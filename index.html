@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Свадьба в Кахетии · 2–4 июля 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=Noto+Sans+Georgian:wght@300;400;500&family=Noto+Serif+Georgian:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine:#6e1f2c; --wine-d:#4a1420; --gold:#b88a4a; --sand:#f6efe4; --cream:#fbf8f2;
+  --ink:#2a2420; --muted:#7a6f66; --line:#e6dccd; --ok:#3f6b4a; --err:#a8322d;
+  --serif:'Cormorant Garamond','Noto Serif Georgian',Georgia,serif; --sans:'Inter','Noto Sans Georgian',system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.6;font-weight:300;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:14px}
+.lead{font-size:18px;color:var(--muted);max-width:620px}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;position:relative;overflow:hidden;
+  background:
+   radial-gradient(ellipse 120% 60% at 50% 115%, #3d4a2a 0%, transparent 60%),
+   linear-gradient(180deg,#e9b98a 0%,#c98463 28%,#8a4b4f 55%,#3e2433 80%,#24161f 100%);}
+.hero svg.mtn{position:absolute;bottom:0;left:0;width:100%;height:46%}
+.hero-inner{position:relative;z-index:2;padding:0 24px}
+.hero .date{font-size:13px;letter-spacing:.3em;text-transform:uppercase;opacity:.9;margin-bottom:28px}
+.hero h1{font-size:clamp(52px,9vw,112px);font-weight:400;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:#f3d9b1}
+.hero .place{font-family:var(--serif);font-size:clamp(20px,2.6vw,28px);font-style:italic;margin:22px 0 40px;opacity:.95}
+.btn{display:inline-block;background:var(--wine);color:#fff;border:0;padding:16px 34px;border-radius:999px;font:500 15px var(--sans);letter-spacing:.03em;cursor:pointer;text-decoration:none;transition:.2s}
+.btn:hover{background:var(--wine-d);transform:translateY(-1px)}
+.btn.light{background:#fff;color:var(--wine)}
+.btn.light:hover{background:var(--sand)}
+.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
+
+/* DAYS */
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+.day{background:#fff;border:1px solid var(--line);border-radius:18px;padding:32px 28px}
+.day .n{font-family:var(--serif);font-size:15px;color:var(--gold);font-style:italic}
+.day h3{font-size:30px;margin:6px 0 4px}
+.day .when{font-size:13px;color:var(--muted);letter-spacing:.04em;margin-bottom:14px}
+.day p{font-size:15px;color:#4d443d}
+
+/* PLACE */
+.place-sec{background:var(--sand)}
+.place-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.place-grid h2{font-size:clamp(36px,5vw,54px);margin-bottom:18px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+.fact{border-top:1px solid var(--line);padding-top:12px}
+.fact b{display:block;font-family:var(--serif);font-size:24px;font-weight:500;color:var(--wine)}
+.fact span{font-size:13px;color:var(--muted)}
+.vista{aspect-ratio:4/5;border-radius:22px;overflow:hidden;position:relative;
+  background:linear-gradient(180deg,#9fb7c9 0%,#d7c7a8 45%,#8e9b5e 46%,#6f7f45 70%,#55642f 100%)}
+.vista svg{position:absolute;inset:0;width:100%;height:100%}
+
+/* RSVP */
+.rsvp h2{font-size:clamp(36px,5vw,54px);margin-bottom:12px}
+.step{margin-top:56px}
+.step-h{display:flex;align-items:baseline;gap:14px;margin-bottom:22px}
+.step-h .num{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--gold)}
+.step-h h3{font-size:30px}
+.pkgs{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;align-items:stretch}
+.pkg{position:relative;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:26px 24px;cursor:pointer;transition:.18s;text-align:left;font:inherit;color:inherit}
+.pkg:hover{border-color:var(--gold)}
+.pkg.on{border-color:var(--wine);box-shadow:0 0 0 3px rgba(110,31,44,.08)}
+.pkg .tag{position:absolute;top:-11px;left:20px;background:var(--gold);color:#fff;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:3px 10px;border-radius:999px;font-weight:500}
+.pkg h4{font-family:var(--serif);font-size:26px;font-weight:500;margin-bottom:4px}
+.pkg .sub{font-size:13px;color:var(--muted);margin-bottom:14px}
+.pkg ul{list-style:none;font-size:14px}
+.pkg li{padding:3px 0 3px 20px;position:relative}
+.pkg li:before{content:'';position:absolute;left:2px;top:11px;width:8px;height:1px;background:var(--gold)}
+.decline{margin-top:16px;font-size:14px;color:var(--muted)}
+.decline button{background:none;border:0;font:inherit;color:var(--wine);text-decoration:underline;cursor:pointer}
+
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label.f{display:block;font-size:13px;color:var(--muted);margin-bottom:6px;font-weight:400}
+input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;font:400 15px var(--sans);background:var(--cream);color:var(--ink);outline:none;transition:.15s}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);background:#fff}
+textarea{min-height:90px;resize:vertical}
+.stepper{display:flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:10px;width:max-content;background:var(--cream)}
+.stepper button{width:44px;height:46px;border:0;background:none;font-size:20px;cursor:pointer;color:var(--wine)}
+.stepper span{min-width:36px;text-align:center;font-weight:500}
+.kids{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.kids select{width:auto;padding:9px 12px;font-size:14px}
+.hint{font-size:13px;color:var(--muted);margin-top:8px}
+
+/* rooms */
+.rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.room{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column}
+.room.sold{opacity:.5}
+.room .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.room h4{font-family:var(--serif);font-size:26px;font-weight:500}
+.room .price{font-weight:500;color:var(--wine);white-space:nowrap}
+.room .price small{font-weight:300;color:var(--muted);font-size:12px}
+.room .desc{font-size:14px;color:#4d443d;margin:8px 0 14px;flex:1}
+.room .meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.chip{font-size:12px;background:var(--sand);padding:4px 10px;border-radius:999px;color:#5c5047}
+.chip.low{background:#f6e2dc;color:var(--err)}
+.beds{display:flex;gap:8px;margin-bottom:12px}
+.beds button{flex:1;padding:9px;border:1px solid var(--line);border-radius:10px;background:var(--cream);font:400 13px var(--sans);cursor:pointer;color:var(--ink)}
+.beds button.on{border-color:var(--wine);background:#fff;color:var(--wine);font-weight:500}
+.beds button:disabled{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+.room .add{width:100%;padding:12px;border-radius:10px;border:1px solid var(--wine);background:#fff;color:var(--wine);font:500 14px var(--sans);cursor:pointer}
+.room .add:hover{background:var(--wine);color:#fff}
+.room .add:disabled{border-color:var(--line);color:var(--muted);background:#fff;cursor:not-allowed}
+
+/* cart */
+.layout{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:start}
+.summary{position:sticky;top:20px}
+.summary h4{font-family:var(--serif);font-size:26px;font-weight:500;margin-bottom:14px}
+.line{display:flex;white-space:normal;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.line>div:last-child{white-space:nowrap}
+.line .x{background:none;border:0;color:var(--muted);cursor:pointer;font-size:12px;text-decoration:underline;margin-top:4px}
+.line .opt{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px;margin-top:6px}
+.total{display:flex;justify-content:space-between;align-items:baseline;padding-top:16px;font-size:15px}
+.total b{font-family:var(--serif);font-size:32px;font-weight:500;color:var(--wine)}
+.cap{margin-top:12px;font-size:13px;padding:10px 12px;border-radius:10px}
+.cap.ok{background:#e8f0e9;color:var(--ok)}
+.cap.bad{background:#f6e2dc;color:var(--err)}
+.empty{font-size:14px;color:var(--muted);padding:8px 0 4px}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:14px;margin-top:14px;cursor:pointer}
+.check input{margin-top:4px;accent-color:var(--wine)}
+.events{display:flex;flex-wrap:wrap;gap:18px}
+
+.submit-row{margin-top:36px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.err{color:var(--err);font-size:14px}
+.done{text-align:center;padding:60px 28px}
+.done h3{font-size:44px;margin-bottom:12px}
+
+/* FAQ */
+.faq{background:var(--sand)}
+.faq h2{font-size:clamp(36px,5vw,54px);margin-bottom:28px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-family:var(--serif);font-size:23px;list-style:none;display:flex;justify-content:space-between}
+summary:after{content:'+';color:var(--gold)}
+details[open] summary:after{content:'–'}
+details p{margin-top:10px;color:#4d443d;max-width:720px}
+footer{background:var(--wine-d);color:#e9d8c4;text-align:center;padding:60px 24px}
+footer h3{font-size:40px;font-style:italic;font-weight:400;color:#fff}
+
+.hidden{display:none!important}
+@media(max-width:900px){
+  .days,.pkgs{grid-template-columns:1fr}
+  .place-grid,.layout{grid-template-columns:1fr}
+  .summary{position:static}
+  .vista{aspect-ratio:16/10}
+  section{padding:72px 0}
+}
+@media(max-width:560px){.grid2{grid-template-columns:1fr}}
+
+.lang{position:fixed;top:18px;right:18px;z-index:50;display:flex;gap:2px;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);border-radius:999px;padding:4px;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.lang button{border:0;background:none;padding:7px 12px;border-radius:999px;font:500 12px var(--sans);letter-spacing:.06em;color:var(--muted);cursor:pointer}
+.lang button.on{background:var(--wine);color:#fff}
+html[lang=ka] .hero h1{font-size:clamp(44px,7.5vw,96px)}
+html[lang=ka] h2, html[lang=ka] h3{letter-spacing:0}
+.hero{background:#24161f}
+.hero-bg{position:absolute;inset:-8% 0 0 0;background-size:cover;background-position:center 60%;will-change:transform;transform:scale(1.08);animation:heroZoom 14s ease-out forwards}
+.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,22,31,.35) 0%,rgba(36,22,31,.15) 40%,rgba(36,22,31,.75) 100%);z-index:1}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero-fade{animation:fadeUp 1.4s .2s both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.countdown{display:flex;gap:28px;justify-content:center;margin:-14px 0 36px}
+.countdown div{text-align:center}
+.countdown b{display:block;font-family:var(--serif);font-size:40px;font-weight:400;line-height:1}
+.countdown span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.scroll-hint{position:absolute;bottom:28px;left:50%;z-index:2;width:22px;height:36px;border:1.5px solid rgba(255,255,255,.7);border-radius:12px;transform:translateX(-50%)}
+.scroll-hint:after{content:'';position:absolute;left:50%;top:7px;width:3px;height:7px;background:#fff;border-radius:2px;transform:translateX(-50%);animation:sh 1.8s infinite}
+@keyframes sh{0%{opacity:0;top:6px}40%{opacity:1}100%{opacity:0;top:20px}}
+.day{padding:0;overflow:hidden;transition:transform .35s,box-shadow .35s}
+.day:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(74,20,32,.12)}
+.day-img{height:210px;background-size:cover;background-position:center;transition:transform .8s}
+.day:hover .day-img{transform:scale(1.05)}
+.day-body{padding:26px 28px 30px}
+.vista{background:none;position:relative;overflow:visible}
+.vista img{width:100%;height:100%;object-fit:cover;border-radius:22px;display:block}
+.vista .vista2{position:absolute;width:48%;height:42%;left:-14%;bottom:-8%;border:6px solid var(--sand);box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.gallery{padding-bottom:40px}
+.gallery h2{font-size:clamp(36px,5vw,54px);margin-bottom:12px}
+.g-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:36px max(24px,calc((100vw - 1032px)/2)) 12px;scrollbar-width:none}
+.g-track::-webkit-scrollbar{display:none}
+.g-item{flex:0 0 auto;width:min(420px,78vw);aspect-ratio:4/5;border:0;padding:0;border-radius:18px;overflow:hidden;scroll-snap-align:center;cursor:zoom-in;background:var(--sand)}
+.g-item:nth-child(even){aspect-ratio:4/3;align-self:center}
+.g-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s}
+.g-item:hover img{transform:scale(1.06)}
+.g-nav{display:flex;gap:10px;justify-content:flex-end;margin-top:8px}
+.g-nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--wine);font-size:18px;cursor:pointer}
+.g-nav button:hover{background:var(--wine);color:#fff}
+.lightbox{position:fixed;inset:0;background:rgba(20,12,16,.92);z-index:100;display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+.lightbox.on{display:flex;animation:fadeUp .3s both}
+.lightbox img{max-width:100%;max-height:100%;border-radius:10px}
+.lb-x{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:40px;cursor:pointer}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s,transform .9s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.vista .vista2{display:none}.countdown{gap:18px}.countdown b{font-size:30px}}
+@media(prefers-reduced-motion:reduce){.hero-bg,.hero-fade{animation:none}.reveal{opacity:1;transform:none}}
+.note{margin-top:28px;max-width:720px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:12px;padding:18px 22px;font-size:15px;color:#4d443d}
+.note b{color:var(--wine);font-weight:500}
+.solo{margin-bottom:24px}.solo-opts{display:grid;grid-template-columns:1fr 1fr;gap:14px}.solo-opts .pkg{padding:20px 22px}.solo-opts h4{font-size:22px}.solo-opts .sub{margin:0}
+@media(max-width:600px){.solo-opts{grid-template-columns:1fr}}
+.pkg{display:flex;flex-direction:column;justify-content:flex-start}
+.pkg.feat{background:var(--wine);color:#fff;border-color:var(--wine);padding:34px 32px}
+.pkg.feat:hover{border-color:var(--gold)}
+.pkg.feat h4{font-size:34px}
+.pkg.feat .sub,.pkg.feat li{color:#f3e3d3}
+.pkg.feat li:before{background:#f3d9b1}
+.pkg.feat .perk{margin-top:16px;font-family:var(--serif);font-style:italic;font-size:19px;color:#f3d9b1}
+.pkg.feat.on{box-shadow:0 0 0 4px rgba(184,138,74,.45)}
+.pkg .check-mark{position:absolute;top:18px;right:20px;width:26px;height:26px;border-radius:50%;border:1.5px solid currentColor;opacity:.5;display:grid;place-items:center;font-size:14px}
+.pkg.on .check-mark{opacity:1;background:var(--gold);border-color:var(--gold);color:#fff}
+.nudge{margin-top:16px;background:#fff;border:1px solid var(--gold);border-radius:16px;padding:20px 22px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;animation:fadeUp .4s both}
+.nudge p{flex:1 1 320px;font-size:15px;color:#4d443d}
+.nudge .btn{padding:12px 24px;font-size:14px}
+.decline{margin-top:22px;font-size:13px;line-height:2}
+.decline button{color:var(--muted);font-size:13px}
+.decline button.on{color:var(--wine);font-weight:500}
+.decline .sep{margin:0 10px;opacity:.5}
+.combos{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;margin-bottom:24px}
+.combos h4{font-family:var(--serif);font-size:26px;font-weight:500;margin-bottom:4px}
+.combo-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.combo{position:relative;text-align:left;border:1.5px solid var(--line);background:var(--cream);border-radius:14px;padding:18px 16px 14px;cursor:pointer;font:inherit;color:inherit;display:flex;flex-direction:column;gap:4px;transition:.15s}
+.combo:hover{border-color:var(--wine);background:#fff}
+.combo b{font-family:var(--serif);font-size:21px;font-weight:500}
+.combo b small{font-family:var(--sans);font-size:12px;color:var(--muted);font-weight:400}
+.combo span{font-size:14px;color:var(--wine);font-weight:500}
+.combo span small{color:var(--muted);font-weight:300}
+.combo em{font-style:normal;font-size:13px;color:var(--wine);text-decoration:underline;margin-top:6px}
+.combo .tag{position:absolute;top:-10px;left:14px;background:var(--gold);color:#fff;font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:2px 9px;border-radius:999px;font-weight:500}
+.room .fit{font-size:12px;font-weight:500;color:var(--muted);margin-bottom:8px}
+.room .fit.yes{color:var(--ok)}
+.room.nofit{background:var(--cream)}
+.room.nofit h4{color:var(--muted)}
+.modal{position:fixed;inset:0;background:rgba(36,22,31,.6);backdrop-filter:blur(4px);z-index:90;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.on{display:flex;animation:fadeUp .3s both}
+.modal-box{background:#fff;border-radius:22px;max-width:560px;width:100%;max-height:92vh;overflow:auto;padding:32px}
+.modal-box h3{font-size:34px;margin-bottom:6px}
+.modal-box dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:18px 0;font-size:15px}
+.modal-box dt{color:var(--muted)}
+.modal-box dd small{color:var(--muted)}
+.cf-total{font-family:var(--serif);font-size:30px;color:var(--wine);line-height:1}
+.cf-warn{background:#fbf1ec;border:1px solid #e9c9bd;border-radius:12px;padding:16px 18px;font-size:14.5px;color:#5a3a33}
+.cf-warn b{color:var(--wine);font-weight:600}
+.cf-check{font-size:14.5px;font-weight:500}
+.modal-actions{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:22px}
+.link-btn{background:none;border:0;font:inherit;font-size:14px;color:var(--muted);text-decoration:underline;cursor:pointer}
+.dress{background:#fff}
+.dress-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.dress h2{font-size:clamp(40px,6vw,64px);font-style:italic;margin-bottom:16px}
+.dc-tips{list-style:none;margin-top:22px}
+.dc-tips li{padding:10px 0 10px 26px;border-top:1px solid var(--line);position:relative;font-size:15px;color:#4d443d}
+.dc-tips li:before{content:'';position:absolute;left:2px;top:19px;width:10px;height:10px;border-radius:50%;background:var(--gold)}
+.dc-palette{background:var(--cream);border-radius:22px;padding:32px}
+.sws{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-bottom:20px}
+.sw{display:block;aspect-ratio:1;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.06);transition:transform .3s}
+.sws .sw:hover{transform:scale(1.15) rotate(-6deg)}
+.dc-yes{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--wine);margin:18px 0 22px;text-align:center}
+.dc-no{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:18px;font-size:14px;color:var(--muted)}
+.dc-no .sw{width:38px;flex:none;position:relative;box-shadow:inset 0 0 0 1px #ccc}
+.dc-no .sw:after{content:'';position:absolute;left:-4px;right:-4px;top:50%;height:2px;background:var(--err);transform:rotate(-45deg)}
+@media(max-width:900px){.dress-grid{grid-template-columns:1fr;gap:32px}}
+.dc-photos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:48px}
+.dc-ph{position:relative;border:0;padding:0;border-radius:16px;overflow:hidden;aspect-ratio:3/4;cursor:zoom-in;background:var(--sand)}
+.dc-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s}
+.dc-ph:hover img{transform:scale(1.06)}
+.dc-ph span{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.92);color:var(--ink);font:500 12px var(--sans);padding:5px 10px;border-radius:999px}
+@media(max-width:900px){.dc-photos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-24px;padding-inline:24px;scrollbar-width:none}.dc-ph{flex:0 0 58vw;scroll-snap-align:start}}
+.dcf{margin-top:28px}
+.dcf-ready{background:var(--wine);color:#fff;border-radius:22px;padding:32px;text-align:center}
+.dcf-ready h3{font-size:clamp(30px,4vw,44px);margin:18px 0 6px}
+.dcf-ready p{color:#f3e3d3;font-size:17px}
+.dcf-bar{max-width:420px;height:8px;border-radius:9px;background:rgba(255,255,255,.2);margin:0 auto;overflow:hidden}
+.dcf-bar i{display:block;height:100%;width:90%;background:var(--gold);border-radius:9px;animation:grow 1.6s ease-out both}
+@keyframes grow{from{width:0}}
+.dcf-hero{width:100%;border-radius:22px;margin-top:24px;display:block}
+.dcf-title{font-size:clamp(34px,5vw,52px);margin-bottom:14px}
+.dcf-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.dcf-cols div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.dcf-cols h4,.dcf-sub{font-family:var(--serif);font-size:24px;font-weight:500;margin-bottom:8px}
+.dcf-cols p{font-size:15px;color:#4d443d}
+.dcf-no{display:flex;align-items:center;gap:12px;margin-top:20px;background:#fbf1ec;border:1px solid #e9c9bd;border-radius:14px;padding:14px 18px}
+.dcf-no .sw{width:34px;flex:none;position:relative;box-shadow:inset 0 0 0 1px #ccc}
+.dcf-no .sw:after{content:'';position:absolute;left:-4px;right:-4px;top:50%;height:2px;background:var(--err);transform:rotate(-45deg)}
+.dcf-no p{font-size:15px;color:#5a3a33}
+.dcf-sub{margin-top:36px}
+.dcf-looks{width:100%;border-radius:16px;display:block}
+.dcf-sws{max-width:620px}
+.dcf-shoes{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;margin-top:40px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px}
+.dcf-shoes h3{font-size:32px;margin-bottom:12px}
+.dcf-shoes p{font-size:15.5px;color:#4d443d;margin-bottom:12px}
+.dcf-dance{font-family:var(--serif);font-style:italic;font-size:21px!important;color:var(--wine)!important}
+.dcf-pool{width:100%;border-radius:14px;display:block;margin-bottom:14px}
+.dcf-shoeimg{width:100%;display:block}
+.dcf-shoelabels{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;font-size:13px;margin-top:6px}
+.dcf-shoelabels b{font-weight:500}
+.dcf-shoelabels .ok{color:var(--ok)}.dcf-shoelabels .bad{color:var(--err)}
+@media(max-width:900px){.dcf-cols,.dcf-shoes{grid-template-columns:1fr}.dcf-looks{max-width:none}}
+body.thanks-mode>header.hero,body.thanks-mode>section{display:none}
+.thanks{padding-bottom:80px}
+.th-hero{position:relative;height:42vh;min-height:300px;background-size:cover;background-position:center 60%;display:flex;align-items:flex-end;justify-content:center;text-align:center;color:#fff}
+.th-hero:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(36,22,31,.2),rgba(36,22,31,.7))}
+.th-in{position:relative;padding:0 24px 76px}
+.th-in .date{font-size:12px;letter-spacing:.3em;text-transform:uppercase;opacity:.9;margin-bottom:10px}
+.th-in h1{font-size:clamp(44px,7vw,80px);font-weight:400}
+.th-in h1 em{color:#f3d9b1}
+.th-body{margin-top:-40px;position:relative}
+.sent{margin-top:28px;font-size:15px}
+.sent a{color:var(--wine)}
+input.invalid,textarea.invalid{border-color:var(--err)!important;background:#fdf3f1!important;box-shadow:0 0 0 3px rgba(168,50,45,.1)}
+input.valid{border-color:#9cbfa5}
+.field-err{color:var(--err);font-size:12.5px;margin-top:5px;min-height:0}
+
+/* ---- v2 additions ---- */
+.deadline-red{color:#c4161c;font-weight:700}
+.eyebrow .deadline-red{letter-spacing:.16em}
+.resort h2{font-size:clamp(38px,5.5vw,60px);margin-bottom:6px}
+.resort .loc{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--gold);margin:14px 0 22px}
+.resort-hero{width:100%;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:var(--sand);margin-top:22px}
+.resort-intro p{font-size:17px;color:#4d443d;max-width:760px;margin-bottom:12px}
+.resort-intro p.accent{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--wine)}
+.rcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:36px}
+.rcard{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.rcard .ph{aspect-ratio:3/2;background:var(--sand)}
+.rcard div.txt{padding:20px 22px 24px}
+.rcard h3{font-size:26px;margin-bottom:6px}
+.rcard p{font-size:15px;color:#4d443d}
+.ph{position:relative;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph.missing:after{content:attr(data-need);position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:18px;font-size:13px;color:var(--muted);background:repeating-linear-gradient(45deg,#f1e8d9,#f1e8d9 12px,#f6efe4 12px,#f6efe4 24px)}
+.road{margin-top:40px;text-align:center;font-family:var(--serif);font-size:clamp(24px,3vw,32px);color:var(--wine);font-style:italic}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.num{background:var(--sand);border-radius:18px;padding:22px;text-align:center}
+.num b{display:block;font-family:var(--serif);font-size:46px;font-weight:500;color:var(--wine);line-height:1}
+.num span{font-size:14px;color:#4d443d}
+.resort-link{text-align:center;margin-top:30px}
+.alt{margin-top:16px;background:#fff;border:1px solid var(--gold);border-radius:16px;padding:20px 22px;animation:fadeUp .4s both}
+.alt p{font-size:15px;color:#4d443d;margin-bottom:14px}
+.alt .row{display:flex;gap:12px;flex-wrap:wrap}
+.btn.ghost{background:#fff;color:var(--wine);border:1px solid var(--wine)}
+.btn.ghost:hover{background:var(--sand)}
+.btn.sm{padding:11px 20px;font-size:14px}
+.kidrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:10px 0;border-top:1px dashed var(--line)}
+.kidrow:first-child{border-top:0}
+.kidrow b{font-weight:500;font-size:14px;min-width:80px}
+.kidrow select{width:auto;padding:9px 12px;font-size:14px}
+.yn{display:flex;align-items:center;gap:8px;font-size:14px;color:#4d443d;flex-wrap:wrap}
+.yn button{border:1px solid var(--line);background:var(--cream);border-radius:999px;padding:7px 16px;font:500 13px var(--sans);cursor:pointer;color:var(--ink)}
+.yn button.on{background:var(--wine);border-color:var(--wine);color:#fff}
+.room.selected{border:2px solid var(--wine);background:#fdf7f3;box-shadow:0 8px 24px rgba(110,31,44,.10)}
+.room .selmark{display:none;align-self:flex-start;background:var(--wine);color:#fff;font-size:12px;font-weight:500;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.room.selected .selmark{display:inline-block}
+.share-opts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.share-opts .pkg h4{font-size:21px}
+.share-opts .price-r{font-weight:500;color:var(--wine);margin-top:6px}
+.req{margin-top:18px;background:#fbf4ee;border:1px solid #ecd8c8;border-radius:14px;padding:18px 20px;font-size:14.5px;color:#4d3d33}
+.req h4{font-family:var(--serif);font-size:22px;font-weight:500;color:var(--wine);margin-bottom:8px}
+.req p{margin-bottom:8px}
+.pay-note{font-size:14px;color:#4d443d;margin-top:4px}
+.th-card{text-align:center;padding:56px 32px}
+.th-card h3{font-size:clamp(36px,5vw,52px);margin-bottom:16px}
+.th-card p{max-width:640px;margin:0 auto 12px;font-size:17px;color:#4d443d}
+.th-card .sig{font-family:var(--serif);font-style:italic;font-size:24px;color:var(--wine);margin-top:18px}
+.dc-teaser{margin-top:28px;background:var(--wine);color:#fff;border-radius:22px;padding:34px;text-align:center}
+.dc-teaser h3{font-size:clamp(28px,4vw,40px);margin:18px 0 8px}
+.dc-teaser p{color:#f3e3d3;margin-bottom:20px}
+.dress .btn{margin-top:20px}
+.dress .sub-it{font-family:var(--serif);font-style:italic;font-size:24px;color:var(--wine);margin:-6px 0 14px}
+.solo-opts .pkg.on,.share-opts .pkg.on{border:2px solid var(--wine);background:#fdf7f3;box-shadow:0 6px 18px rgba(110,31,44,.10)}
+.solo-opts .pkg.on:after,.share-opts .pkg.on:after{content:'✓';position:absolute;top:12px;right:14px;width:24px;height:24px;border-radius:50%;background:var(--wine);color:#fff;font-size:13px;display:grid;place-items:center}
+.solo-opts .pkg,.share-opts .pkg{padding-right:44px}
+.total b{white-space:nowrap}
+.modal{padding:12px}
+.modal-box{display:flex;flex-direction:column;padding:0;max-height:calc(100dvh - 24px);overflow:hidden}
+.cf-scroll{overflow-y:auto;padding:26px 28px 8px;flex:1 1 auto;min-height:0}
+.cf-scroll h3{font-size:30px}
+.cf-scroll dl{margin:14px 0}
+.cf-foot{flex:none;border-top:1px solid var(--line);padding:14px 28px 18px;background:#fff;box-shadow:0 -8px 18px rgba(0,0,0,.05)}
+.cf-foot .cf-check{margin-top:0;font-size:14px}
+.cf-foot .modal-actions{margin-top:12px}
+.req{padding:14px 16px;font-size:14px}.req p{margin-bottom:6px}.req h4{font-size:20px}
+@media(max-width:600px){.cf-scroll dl{grid-template-columns:1fr;gap:2px}.cf-scroll dd{margin-bottom:10px}.cf-total{white-space:nowrap}.cf-foot .modal-actions{gap:10px 16px}.cf-foot .btn{flex:1 1 auto}.cf-scroll{padding:20px 18px 6px}.cf-foot{padding:12px 18px 14px}.cf-scroll h3{font-size:26px}.cf-foot .btn{padding:13px 22px}}
+/* ---- couple photos ---- */
+.hero-photos{display:none}
+@media(min-width:901px){
+  .hero{justify-content:flex-start;text-align:left}
+  .hero:after{background:linear-gradient(90deg,rgba(36,22,31,.82) 0%,rgba(36,22,31,.55) 45%,rgba(36,22,31,.35) 100%)}
+  .hero-inner{width:52%;padding-left:6vw}
+  .hero .countdown{justify-content:flex-start}
+  .hero-photos{display:block;position:absolute;z-index:2;right:6vw;top:max(90px,calc(50vh - min(38vh,350px)));width:min(36vw,500px);height:min(76vh,700px);animation:fadeUp 1.4s .5s both}
+  .hp1{position:absolute;right:0;top:0;width:74%;height:90%;object-fit:cover;object-position:center 40%;border-radius:999px 999px 22px 22px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+  .hp2{position:absolute;left:0;bottom:0;width:44%;height:44%;object-fit:cover;object-position:center 30%;border-radius:18px;border:6px solid #fbf8f2;transform:rotate(-5deg);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+}
+@media(max-width:900px){.hero-bg{background-image:url('img/couple-hair.jpg')!important;background-position:center 30%!important}.hero{align-items:flex-end;padding-bottom:84px}.hero:after{background:linear-gradient(180deg,rgba(36,22,31,0) 25%,rgba(36,22,31,.55) 55%,rgba(36,22,31,.85) 100%)}}
+.us{padding:72px 0 40px}
+.us h2{font-size:clamp(32px,4.5vw,48px);max-width:760px;margin-bottom:36px}
+.us-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.us-grid figure{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 18px 40px rgba(74,20,32,.12)}
+.us-grid figure:nth-child(2){margin-top:48px}
+.us-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s}
+.us-grid figure:hover img{transform:scale(1.04)}
+@media(max-width:700px){.us-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-24px;padding:0 24px 10px;scrollbar-width:none}.us-grid figure{flex:0 0 70vw;scroll-snap-align:center}.us-grid figure:nth-child(2){margin-top:0}}
+.th-hero{height:auto;min-height:0;background:linear-gradient(180deg,#24161f 0%,#4a1420 70%,var(--cream) 70%)!important;padding-top:70px}
+.th-hero:before{display:none}
+.th-in{padding:0 24px 0!important}
+.th-photo{display:block;margin:28px auto 0;width:min(340px,72vw);aspect-ratio:3/4;object-fit:cover;object-position:center 30%;border-radius:999px 999px 24px 24px;box-shadow:0 24px 50px rgba(0,0,0,.3);border:6px solid #fbf8f2}
+.th-body{margin-top:28px!important}
+/* v3: clearer choices + compact thanks */
+.pkg.feat{background:#fff!important;color:var(--ink)!important;border:2px solid var(--wine)!important}
+.pkg.feat .sub,.pkg.feat li{color:#4d443d!important}
+.pkg.feat li:before{background:var(--gold)!important}
+.pkg.feat .perk{color:var(--wine)!important}
+.pkg.on,.pkg.feat.on{background:var(--wine)!important;color:#fff!important;border-color:var(--wine)!important;box-shadow:0 0 0 4px rgba(184,138,74,.45)!important}
+.pkg.on .sub,.pkg.on li,.pkg.on .perk{color:#f3e3d3!important}
+.pkg .pick{margin-top:18px;align-self:flex-start;display:inline-block;padding:11px 22px;border-radius:999px;background:var(--wine);color:#fff;font:500 14px var(--sans)}
+.pkg:not(.feat):not(.on) .pick{background:#fff;color:var(--wine);border:1px solid var(--wine)}
+.pkg.on .pick{background:#fff;color:var(--wine)}
+.pkg .check-mark{color:var(--wine)}
+.pkg.on .check-mark{color:#fff}
+.addlbl{font-size:13px;color:var(--muted);margin-bottom:8px}
+.addbeds{display:flex;flex-direction:column;gap:8px}
+.room .add{text-align:left;padding:11px 14px}
+.th-body{margin-top:0!important;padding-top:84px}
+.th-card{display:grid;grid-template-columns:260px 1fr;gap:36px;align-items:center;text-align:left;padding:36px!important}
+.th-card .th-photo{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 30%;border-radius:999px 999px 20px 20px;display:block;box-shadow:0 18px 40px rgba(74,20,32,.18)}
+.th-meta{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.th-meta em{font-style:normal}
+.th-card h3{font-size:clamp(32px,4vw,46px)!important;margin-bottom:14px!important}
+.th-card p{margin:0 0 10px!important;max-width:none!important;font-size:16.5px!important}
+.th-card .sig{margin-top:12px!important}
+@media(max-width:700px){.th-body{padding-top:70px}.th-card{grid-template-columns:1fr;gap:18px;text-align:center;padding:24px 20px!important}.th-card .th-photo{width:150px;margin:0 auto}.th-card h3{font-size:30px!important}.th-card p{font-size:15.5px!important}}
+.th-body{padding-top:70px!important}
+.th-card{padding:28px 32px!important}
+.dc-mini{margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.dc-mini .dcf-bar{max-width:none;height:6px;background:var(--sand);margin:0 0 14px}
+.dc-mini-row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.dc-mini-row b{display:block;font-family:var(--serif);font-size:22px;font-weight:500;color:var(--wine)}
+.dc-mini-row span{font-size:14px;color:var(--muted)}
+.dc-mini .btn{padding:13px 24px;font-size:14px}
+@media(max-width:700px){.th-body{padding-top:62px!important}.th-card{padding:18px 18px 20px!important;gap:12px!important}.th-card .th-photo{width:110px!important}.th-card h3{font-size:26px!important;margin-bottom:8px!important}.th-card p{font-size:14.5px!important;margin-bottom:6px!important}.th-card .sig{font-size:20px!important;margin-top:6px!important}.th-meta{margin-bottom:4px}.dc-mini{margin-top:12px;padding-top:12px}.dc-mini-row{justify-content:center;text-align:center}.dc-mini .btn{width:100%}}
+@media(max-width:700px) and (max-height:740px){.th-body{padding-top:56px!important}.th-card .th-photo{width:72px!important}.th-card p{font-size:14px!important;line-height:1.45}.th-card h3{font-size:24px!important}.dc-mini-row b{font-size:19px}}
+@media(max-width:900px){.rcards{grid-template-columns:1fr}.nums{grid-template-columns:1fr 1fr}.share-opts{grid-template-columns:1fr}.resort-hero{aspect-ratio:4/3}}
+</style>
+</head>
+<body>
+
+<!-- TEST: кнопка сброса для проверки флоу. Удалить перед запуском (блок до /TEST) -->
+<button type="button" id="testReset" style="position:fixed;left:14px;top:18px;z-index:60;background:#222;color:#fff;border:0;border-radius:999px;padding:10px 16px;font:500 12px system-ui;opacity:.85;cursor:pointer">↺ Тест: сбросить ответ</button>
+<!-- /TEST -->
+<div class="lang" role="group" aria-label="Language">
+  <button type="button" data-lang="ru">RU</button>
+  <button type="button" data-lang="en">EN</button>
+</div>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="hero-bg" id="heroBg" style="background-image:url('https://images.unsplash.com/photo-1688568383745-2369fe4abbc4?auto=format&fit=crop&w=2000&q=75')"></div>
+  <div class="hero-inner"><div class="hero-fade">
+    <div class="date" data-i18n="heroDate"></div>
+    <h1 id="heroNames"></h1>
+    <div class="place" data-i18n="heroPlace"></div>
+    <div class="countdown" id="countdown"></div>
+    <a href="#rsvp" class="btn light" data-i18n="heroCta"></a>
+  </div></div>
+  <div class="hero-photos" aria-hidden="true">
+    <img class="hp1" src="img/couple-hair.jpg" alt="">
+    <img class="hp2" src="img/couple-hug.jpg" alt="">
+  </div>
+  <a href="#us" class="scroll-hint" aria-label="scroll"></a>
+</header>
+
+<!-- ================= US ================= -->
+<section class="us" id="us">
+  <div class="wrap">
+    <div class="us-grid">
+      <figure class="reveal"><img src="img/couple-kiss1.jpg" alt="" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/couple-snow.jpg" alt="" loading="lazy"></figure>
+      <figure class="reveal"><img src="img/couple-surf.jpg" alt="" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DAYS ================= -->
+<section id="days">
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="progEyebrow"></div>
+    <h2 style="font-size:clamp(36px,5vw,54px);margin-bottom:14px" data-i18n="progTitle"></h2>
+    <p class="lead" data-i18n="progLead"></p>
+    <div class="days">
+      <div class="day reveal"><div class="day-img" style="background-image:url('https://images.unsplash.com/photo-1662495051087-3266e9608efd?auto=format&fit=crop&w=900&q=75')"></div><div class="day-body"><div class="n" data-i18n="d1n"></div><h3 data-i18n="d1t"></h3><div class="when" data-i18n="d1w"></div><p data-i18n="d1p"></p></div></div>
+      <div class="day reveal"><div class="day-img" style="background-image:url('https://images.unsplash.com/photo-1780728953877-94eeb0f55b23?auto=format&fit=crop&w=900&q=75')"></div><div class="day-body"><div class="n" data-i18n="d2n"></div><h3 data-i18n="d2t"></h3><div class="when" data-i18n="d2w"></div><p data-i18n="d2p"></p></div></div>
+      <div class="day reveal"><div class="day-img" style="background-image:url('https://images.unsplash.com/photo-1779766342185-677b42fd175d?auto=format&fit=crop&w=900&q=75')"></div><div class="day-body"><div class="n" data-i18n="d3n"></div><h3 data-i18n="d3t"></h3><div class="when" data-i18n="d3w"></div><p data-i18n="d3p"></p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESORT ================= -->
+<section class="resort place-sec" id="resort">
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="rsEyebrow"></div>
+    <h2>Panorama Kakheti Resort</h2>
+    <div class="resort-hero ph reveal" data-need="img/resort-main.jpg — открытый бассейн с панорамой виноградников"><img src="img/resort-main.jpg" alt="" loading="lazy"></div>
+    <div class="loc" data-i18n="rsLoc"></div>
+    <div class="resort-intro">
+      <p data-i18n="rsP1"></p><p data-i18n="rsP2"></p><p class="accent" data-i18n="rsP3"></p>
+    </div>
+    <div class="rcards" id="rcards"></div>
+    <div class="road" data-i18n="rsRoad"></div>
+    <div class="nums">
+      <div class="num"><b>39</b><span data-i18n="n1"></span></div>
+      <div class="num"><b>4</b><span data-i18n="n2"></span></div>
+      <div class="num"><b data-i18n="n3b"></b><span data-i18n="n3"></span></div>
+      <div class="num"><b>3</b><span data-i18n="n4"></span></div>
+    </div>
+    <div class="resort-link"><a class="btn ghost" href="https://www.panoramakakheti.ge/en/" target="_blank" rel="noopener" data-i18n="rsLink"></a></div>
+  </div>
+</section>
+
+<!-- ================= RSVP ================= -->
+<section class="rsvp" id="rsvp">
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="rsvpBy"></div>
+    <h2 data-i18n="rsvpTitle"></h2>
+    <p class="lead" data-i18n="rsvpLead"></p>
+    <div class="note" data-i18n="rsvpNote"></div>
+
+    <div id="formArea">
+      <div class="step">
+        <div class="step-h"><span class="num">01</span><h3 data-i18n="s1"></h3></div>
+        <div class="pkgs" id="pkgs"></div>
+        <div class="nudge hidden" id="nudge"><p id="nudgeText"></p><button type="button" class="btn" id="nudgeBtn"></button></div>
+        <div class="alt hidden" id="altBox"><p id="altText"></p><div class="row"><button type="button" class="btn sm" id="altYes"></button><button type="button" class="btn sm ghost" id="altNo"></button></div></div>
+        <div class="decline">
+          <button type="button" id="elseBtn" data-i18n="elseBtn"></button><span class="sep">·</span>
+          <button type="button" id="declineBtn" data-i18n="declineBtn"></button>
+        </div>
+      </div>
+
+      <div class="step hidden" id="stepGuests">
+        <div class="step-h"><span class="num">02</span><h3 data-i18n="s2"></h3></div>
+        <div class="card">
+          <div class="grid2">
+            <div><label class="f" for="fName" data-i18n="fName"></label><input type="text" id="fName" aria-describedby="fNameErr" autocomplete="name"><div class="field-err" id="fNameErr"></div></div>
+            <div><label class="f" for="fEmail" data-i18n="fEmail"></label><input type="email" id="fEmail" aria-describedby="fEmailErr" autocomplete="email"><div class="field-err" id="fEmailErr"></div></div>
+            <div><label class="f" for="fPhone" data-i18n="fPhone"></label><input type="tel" id="fPhone" aria-describedby="fPhoneErr" autocomplete="tel"><div class="field-err" id="fPhoneErr"></div></div>
+            <div></div>
+            <div id="guestCounts1">
+              <label class="f" data-i18n="fAdults"></label>
+              <div class="stepper"><button type="button" data-d="adults:-1">−</button><span id="adultsV">2</span><button type="button" data-d="adults:1">+</button></div>
+            </div>
+            <div id="guestCounts2">
+              <label class="f" data-i18n="fKids"></label>
+              <div class="stepper"><button type="button" data-d="kids:-1">−</button><span id="kidsV">0</span><button type="button" data-d="kids:1">+</button></div>
+            </div>
+          </div>
+          <p class="hint" id="kidsHint" data-i18n="kidsHint" style="margin-top:12px"></p>
+          <div id="kidRows" style="margin-top:6px"></div>
+          <div id="eventsBox" class="hidden" style="margin-top:22px">
+            <label class="f" data-i18n="evQ"></label>
+            <div class="events">
+              <label class="check" style="margin:0"><input type="checkbox" value="rehearsal" class="ev"> <span data-i18n="ev1"></span></label>
+              <label class="check" style="margin:0"><input type="checkbox" value="wedding" class="ev" checked> <span data-i18n="ev2"></span></label>
+              <label class="check" style="margin:0"><input type="checkbox" value="pool" class="ev"> <span data-i18n="ev3"></span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step hidden" id="stepRooms">
+        <div class="step-h"><span class="num">03</span><h3 data-i18n="s3"></h3></div>
+        <div class="solo hidden" id="soloBox">
+          <label class="f" data-i18n="soloQ"></label>
+          <div class="solo-opts">
+            <button type="button" class="pkg" data-solo="own"><h4 data-i18n="soloOwnT"></h4></button>
+            <button type="button" class="pkg" data-solo="share"><h4 data-i18n="soloShareT"></h4></button>
+          </div>
+          <div id="shareBox" class="hidden" style="margin-top:16px">
+            <div class="share-opts">
+              <button type="button" class="pkg" data-mates="1"><h4 data-i18n="share1"></h4><div class="price-r" id="pr1"></div></button>
+              <button type="button" class="pkg" data-mates="2"><h4 data-i18n="share2"></h4><div class="price-r" id="pr2"></div></button>
+            </div>
+            <p class="hint" style="margin:10px 0 14px" data-i18n="shareEst"></p>
+            <label class="f" for="fMate" data-i18n="mateWish"></label><input type="text" id="fMate">
+          </div>
+        </div>
+        <div id="combos"></div>
+        <div class="layout" id="roomLayout">
+          <div><div class="rooms" id="rooms"></div></div>
+          <aside class="card summary">
+            <h4 data-i18n="sumTitle"></h4>
+            <div id="nightsInfo" class="hint" style="margin:-6px 0 8px"></div>
+            <div id="cart"></div>
+            <div class="total"><span data-i18n="total"></span><b id="totalV">0</b></div>
+            <div class="hint" style="text-align:right;margin-top:4px" data-i18n="payOnSite"></div>
+            <div id="capMsg"></div>
+          </aside>
+        </div>
+        <div class="card hidden" id="shareSummary"></div>
+      </div>
+
+      <div class="step hidden" id="stepFinal">
+        <div class="submit-row">
+          <button class="btn" id="submitBtn" type="button" data-i18n="submit"></button>
+          <span class="err" id="errMsg"></span>
+        </div>
+      </div>
+    </div>
+    <div class="card sent hidden" id="sentBox"><span data-i18n="sentNote"></span> <a href="#thanks" data-i18n="sentLink"></a></div>
+  </div>
+</section>
+
+<!-- ================= DRESS CODE (short) ================= -->
+<section class="dress">
+  <div class="wrap dress-grid">
+    <div>
+      <div class="eyebrow" data-i18n="dcEyebrow"></div>
+      <h2>Summer Formal</h2>
+      <div class="sub-it">Color encouraged</div>
+      <p class="lead" data-i18n="dcLead"></p>
+      <a class="btn" href="dresscode.html" data-i18n="dcOpen"></a>
+    </div>
+    <div class="dc-palette reveal">
+      <div class="sws" id="palette"></div>
+      <div class="dc-no">
+        <span class="sw no" style="--c:#fff"></span><span class="sw no" style="--c:#111"></span>
+        <span data-i18n="dcNo"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq">
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="faqEyebrow"></div>
+    <h2 data-i18n="faqTitle"></h2>
+    <details><summary data-i18n="q1"></summary><p data-i18n="a1"></p></details>
+    <details><summary data-i18n="q2"></summary><p data-i18n="a2"></p></details>
+    <details><summary data-i18n="q3"></summary><p data-i18n="a3"></p></details>
+    <details><summary data-i18n="q4"></summary><p data-i18n="a4"></p></details>
+    <details><summary data-i18n="q5"></summary><p data-i18n="a5"></p></details>
+  </div>
+</section>
+
+<div class="modal" id="confirm" role="dialog" aria-modal="true" aria-labelledby="cfTitle">
+  <div class="modal-box">
+    <div class="cf-scroll">
+      <h3 id="cfTitle" data-i18n="cfTitle"></h3>
+      <p class="hint" data-i18n="cfLead"></p>
+      <div id="cfBody"></div>
+    </div>
+    <div class="cf-foot">
+      <div id="cfAgreeWrap"></div>
+      <div class="modal-actions">
+      <button type="button" class="btn" id="cfYes" data-i18n="cfYes"></button>
+      <button type="button" class="link-btn" id="cfBack" data-i18n="cfBack"></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= THANK-YOU PAGE ================= -->
+<main id="thanksPage" class="thanks hidden">
+  <div class="wrap th-body">
+    <div class="card th-card" id="doneBox">
+      <img class="th-photo" src="img/couple-hug.jpg" alt="">
+      <div class="th-txt">
+        <div class="th-meta"><span id="thNames"></span> · <span data-i18n="heroDate"></span></div>
+        <h3 id="doneTitle"></h3>
+        <div id="doneText"></div>
+        <div class="dc-mini" id="dcTeaser">
+          <div class="dcf-bar"><i></i></div>
+          <div class="dc-mini-row"><div><b data-i18n="dfReady"></b><span data-i18n="dfLeft"></span></div>
+          <a class="btn" href="dresscode.html" data-i18n="dcOpen"></a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap" style="text-align:center;margin-top:40px"><a href="#" class="link-btn" id="thBack" data-i18n="thBack"></a></div>
+</main>
+
+<footer>
+  <h3 id="footNames"></h3>
+  <p style="margin-top:10px" data-i18n="footer"></p>
+</footer>
+
+<script>
+/* =========================================================
+   НАСТРОЙКИ
+   ========================================================= */
+const CONFIG = {
+  names: { ru: ['Саша', 'Юра'], en: ['Sasha', 'Yura'] },
+  endpoint: '',                         // URL Google Apps Script (см. README). Пусто = демо-режим
+  usdRate: 2.7,                         // GEL за 1 USD
+  share: { 1: [110, 115], 2: [74, 77] },// совместное размещение: USD за человека за ночь (1 сосед / 2 соседа)
+};
+
+/* =========================================================
+   ТЕКСТЫ RU / EN
+   ========================================================= */
+const T = {
+ru: {
+  pick: 'Выбрать', picked: '✓ Выбрано',
+  title: 'Саша & Юра · Свадебный уикенд в Кахети · 2–4 июля 2027',
+  heroDate: '2 — 4 июля 2027', heroPlace: 'Проведите с нами свадебный уикенд в Кахети.', heroCta: 'Разделить эти дни с нами',
+  cdD: 'дней', cdH: 'часов', cdM: 'минут', cdS: 'секунд',
+  progEyebrow: 'Программа', progTitle: 'Не один вечер, а целые выходные',
+  progLead: 'Июль, виноградники Алазанской долины и три дня вместе с самыми близкими людьми.',
+  d1n: 'День первый', d1t: 'Предсвадебный ужин', d1w: 'Пятница, 2 июля',
+  d1p: 'Наш свадебный уикенд начинается с неспешного отдыха у бассейна и долгожданных встреч. Вечером соберёмся на крыше, среди закатных красок Алазанской долины, чтобы отрепетировать церемонию под хупой. А после — ужин, музыка, смех и первый прекрасный вечер вместе, в предвкушении самого важного дня.',
+  d2n: 'День второй', d2t: 'Свадьба', d2w: 'Суббота, 3 июля',
+  d2p: 'Неспешное утро у бассейна, общение и подготовка к самому важному событию нашего уикенда. На закате — свадебная церемония с видом на Алазанскую долину, затем праздничный ужин у бассейна и танцы до рассвета.',
+  d3n: 'День третий', d3t: 'Вечеринка у бассейна', d3w: 'Воскресенье, 4 июля · 11:00–14:00',
+  d3p: 'В 11:00 встречаемся у бассейна и приступаем к лечебным процедурам после бурной ночи: похмельный бранч, солнечные ванны, музыка и, конечно, ещё немного танцев! В 14:00 вместе покидаем отель, увозя с собой воспоминания о нашем прекрасном уикенде.',
+  rsEyebrow: 'Место нашей встречи', rsLoc: 'Ахашени · Кахети · Грузия',
+  rsP1: 'Мы долго искали место, где хотелось бы не просто отпраздновать свадьбу, а провести несколько прекрасных летних дней вместе с вами.',
+  rsP2: 'Среди виноградников Алазанской долины расположился камерный дизайнерский резорт, где современный комфорт встречается с грузинским гостеприимством. Неспешные завтраки, солнечные дни у бассейна, отдых в SPA и вечера, которые не хочется заканчивать.',
+  rsP3: 'Именно таким мы представляем наш свадебный уикенд.',
+  rsRoad: 'Всего 1,5 часа от Тбилиси. А ощущение — словно вы уехали в маленький отпуск.',
+  n1: 'дизайнерских номеров', n2: 'бассейна, включая гидротерапевтический', n3b: '1,5', n3: 'часа от Тбилиси', n4: 'дня маленького летнего отпуска',
+  rsLink: 'Познакомиться с резортом поближе →',
+  rcards: [
+    ['Камерный резорт', 'Всего 39 дизайнерских номеров, большинство — с балконами или террасами.'],
+    ['SPA & Wellness', 'Просторный SPA-комплекс с бассейнами, саунами, хаммамом и джакузи.'],
+    ['Лето у бассейна', 'Открытый бассейн, солнечные ванны и бескрайние виды на Алазанскую долину.'],
+    ['Вкус Грузии', 'Современная грузинская кухня, локальные продукты и щедрое кахетинское гостеприимство.'],
+    ['Для самых музыкальных', 'Отдельное караоке-пространство для тех, кому всегда хочется продолжения вечера.'],
+    ['Вдали от суеты', 'Прогулки, свежий воздух и тишина среди виноградников.'],
+  ],
+  rsvpBy: 'Пожалуйста, подтвердите участие до <span class="deadline-red">31 декабря 2026 года</span>',
+  rsvpTitle: 'Проведите эти дни с нами',
+  rsvpLead: 'Нам хочется, чтобы самые близкие были рядом не один вечер, а все выходные: встретили закат накануне, были с нами в главный момент и наутро вспоминали его вместе у бассейна. Давайте сделаем их лучшими выходными этого лета.',
+  rsvpNote: 'Пожалуйста, подтвердите участие до <span class="deadline-red">31 декабря 2026 года</span>. Мы заранее бронируем номера для гостей и сами распределяем их, поэтому нам важно знать, кто приедет и на какие дни. Проживание каждый оплачивает самостоятельно, <b>на месте, в отеле</b>.',
+  s1: 'Когда вы с нами', s2: 'Кто едет', s3: 'Ваш номер',
+  pkg: {
+    fri_sat: { title: 'Пятница + суббота', sub: '2 ночи · заезд 2 июля, выезд 4 июля', tag: 'Рекомендуем', perk: 'Так мы всё и задумали: три дня вместе, без спешки', items: ['Предсвадебный ужин', 'Свадьба', 'Вечеринка у бассейна'] },
+    sat: { title: 'Только суббота', sub: '1 ночь · заезд 3 июля, выезд 4 июля', items: ['Свадьба', 'Вечеринка у бассейна'] },
+    elsewhere: { title: 'Без проживания в отеле' },
+    decline: { title: 'Не сможет приехать' },
+  },
+  nudgeSat: 'Предсвадебный ужин — самый тёплый вечер выходных: закат на крыше, репетиция церемонии и первые объятия. Останьтесь на две ночи, будет жалко его пропустить.', nudgeSatBtn: 'Добавить пятницу',
+  elseBtn: 'Без проживания в отеле', declineBtn: 'Сообщить, что не сможем',
+  altElse: 'Самое ценное случается между событиями: завтраки, бассейн, разговоры до утра. В отеле будут все наши, и нам очень хочется, чтобы вы были рядом.',
+  altElseYes: 'Всё-таки остановлюсь в отеле.', altElseNo: 'Продолжить без проживания.',
+  altDecl: 'Очень жаль, если не получится! Подтвердите, пожалуйста, или вернитесь к выбору.',
+  altDeclYes: 'К сожалению, не сможем приехать', altDeclNo: 'Вернуться к выбору',
+  fName: 'Имя и фамилия *', fEmail: 'Email *', fPhone: 'Телефон / Telegram',
+  fAdults: 'Взрослые и дети от 5 лет', fKids: 'Дети до 5 лет', kidsHint: 'Детям от 5 лет по правилам отеля нужна отдельная кровать, поэтому, пожалуйста, укажите их вместе со взрослыми.',
+  kid: i => `Ребёнок ${i}`, kidAgePh: 'Возраст', age: a => a === 0 ? 'до 1 года' : `${a} ${a === 1 ? 'год' : a < 5 ? 'года' : 'лет'}`,
+  qCot: 'Нужна ли вам детская кроватка?', qBed: 'Нужна ли вашему ребёнку дополнительная кровать?', yes: 'Да', no: 'Нет',
+  evQ: 'В какие дни присоединитесь?', ev1: 'Пт · предсвадебный ужин', ev2: 'Сб · свадьба', ev3: 'Вс · вечеринка у бассейна',
+  soloQ: 'Вы едете один или одна:', soloOwnT: 'Хочу номер целиком для себя.', soloShareT: 'Готов(а) разделить номер с другими гостями.',
+  share1: 'Готов(а) разделить номер с одним гостем', share2: 'Готов(а) разделить номер с двумя гостями',
+  shareEst: 'Стоимость указана ориентировочно, за одного человека за ночь.',
+  mateWish: 'Уже знаете, с кем хотели бы разделить номер? Укажите имя или имена.',
+  perNightPP: 'за ночь',
+  comboTitle: 'Как разместить вашу компанию', comboHint: 'Подобрали варианты под ваш состав. Нажмите, чтобы выбрать, или соберите по-своему из номеров ниже.', comboPick: 'Выбрать этот вариант', comboOne: 'Все в одном номере', comboBest: 'Выгоднее всего', comboNone: 'Готового варианта нет. Напишите нам — поможем подобрать.',
+  room: {
+    standard: 'Уютный номер для двоих. Можно поставить детскую кроватку для малыша до 5 лет.',
+    superior: 'Просторнее стандарта, для двоих.',
+    junior: 'Балкон с видом на Алазанскую долину. Можно поставить детскую кроватку для малыша до 5 лет.',
+    premier: 'Собственная терраса с выходом к бассейну. Можно поставить полноценную дополнительную кровать.',
+    suite: 'Две спальни, панорамный балкон 45 м², ванна. Для компании из 4–6 человек.',
+  },
+  bed: { double: 'Одна большая кровать', twin: 'Две отдельные кровати', any: '' },
+  perNight: '/ ночь', guests: n => `${n} ${/[5-9]$/.test(String(n)) ? 'гостей' : 'гостя'}`,
+  fitsYou: '✓ Поместитесь все', needMore: 'Нужен ещё один номер', add: 'Добавить номер', addMore: 'Добавить ещё один', selected: n => n > 1 ? `✓ Выбрано: ${n}` : '✓ Выбран',
+  sumTitle: 'Ваше проживание', total: 'Итого', payOnSite: 'Оплата на месте, в отеле', emptyCart: 'Выберите номер слева.', remove: 'убрать',
+  cotTag: 'детская кроватка', extraTag: n => n > 1 ? `${n} доп. кровати` : 'доп. кровать', extraTbd: 'Стоимость дополнительной кровати уточним отдельно.',
+  nights: n => `${n} ${n === 1 ? 'ночь' : n < 5 ? 'ночи' : 'ночей'}`,
+  capOk: 'Места хватает для всех ✓',
+  errNoRoom: 'Добавьте хотя бы один номер.', errCap: 'В выбранных номерах не хватает мест. Добавьте номер или выберите вариант выше.',
+  errPkg: 'Выберите вариант участия.', errName: 'Укажите имя и фамилию через пробел, только буквы.', errEmail: 'Похоже, в email ошибка. Нужен формат name@mail.com',
+  errPhone: 'Укажите телефон (+995 …) или ник в Telegram.', errKids: 'Ответьте, пожалуйста, нужна ли детская кроватка.',
+  errSolo: 'Выберите: свой номер или совместное размещение.', errMates: 'Выберите, со сколькими гостями готовы разделить номер.', errEvents: 'Отметьте хотя бы один день.',
+  submit: 'Отправить ответ', sending: 'Отправляем…', errSend: 'Не получилось отправить. Попробуйте ещё раз.',
+  errTaken: 'Пока вы выбирали, один из номеров заняли. Мы обновили варианты, выберите, пожалуйста, другой.',
+  cfTitle: 'Подтвердите бронирование', cfLead: 'Проверьте, всё ли верно, и подтвердите.',
+  cfPkg: 'Вариант', cfAcc: 'Размещение', cfShare1: 'совместное, вдвоём', cfShare2: 'совместное, втроём', cfOwn: 'свой номер',
+  cfEst: 'Ориентировочная стоимость', cfTotal: 'Итого',
+  cfPay: 'Проживание оплачивается самостоятельно на месте, в отеле.', cfFinal: 'Окончательную стоимость мы подтвердим после распределения гостей по номерам.',
+  reqT: 'Небольшая, но важная просьба от нас 🤍',
+  req: ['Мы заранее бронируем номера для наших гостей и гарантируем отелю их оплату.', 'Пожалуйста, подтверждайте бронирование, если вы уверены в своих планах и готовы самостоятельно оплатить проживание.', 'Если ваши планы изменятся, сообщите нам об этом как можно раньше: после определённого срока мы уже не сможем отменить бронирование, и стоимость номера ляжет на нас.', 'Спасибо, что относитесь к этому с пониманием и ответственностью!'],
+  cfCheckRange: 'Я подтверждаю бронирование и соглашаюсь самостоятельно оплатить своё проживание в пределах указанной стоимости.',
+  cfCheckFixed: s => `Я подтверждаю бронирование и соглашаюсь самостоятельно оплатить своё проживание: ${s}.`,
+  cfYes: 'Подтверждаю и отправляю', cfBack: 'Вернуться и изменить',
+  doneT: 'Ура! Встречаемся в Кахети!',
+  doneX: ['Как же здорово, что вы будете с нами! Мы с огромной радостью представляем эти летние дни в окружении самых близких людей. Впереди столько красивых, весёлых и трогательных моментов, которые мы разделим с вами.', 'Уже считаем дни до нашей встречи!'],
+  doneSig: 'С любовью, Саша и Юра ♡',
+  doneDeclineT: 'Спасибо, что ответили', doneDeclineX: ['Очень жаль, что не получится. Будем скучать и обязательно поделимся фотографиями!'],
+  dfReady: 'Теперь вы на 90% готовы', dfLeft: 'Остались детали: дресс-код на все три дня', dcOpen: 'Открыть дресс-код →',
+  sentNote: 'Ваш ответ уже отправлен.', sentLink: 'Открыть страницу с деталями →', thBack: '← Вернуться на главную',
+  dcEyebrow: 'Дресс-код', dcLead: 'Нарядно, легко и по-летнему. Любые цвета — от пастельных до самых насыщенных, принты и интересные силуэты. Просим лишь избегать полностью белых и полностью чёрных образов. У каждого из трёх дней — своё настроение.',
+  dcNo: 'Без полностью белых и полностью чёрных образов',
+  faqEyebrow: 'Вопросы', faqTitle: 'Полезно знать',
+  q1: 'Как оплатить проживание?', a1: 'Оплата на месте, в отеле. Заранее ничего переводить не нужно: номер закрепляется за вами после отправки анкеты, а оплатите вы его, когда приедете.',
+  q2: 'Как добраться?', a2: 'От аэропорта Тбилиси до отеля — около полутора часов на автомобиле. Для вашего удобства мы организуем групповые трансферы: по одному рейсу из Тбилиси в пятницу и субботу и один обратный рейс в воскресенье. Ближе к свадьбе мы уточним ваши планы и поделимся временем и местом отправления.',
+  q3: 'Можно ли приехать с детьми?', a3: 'Конечно! Мы очень любим ваших детей и будем искренне рады разделить этот праздник и с ними. В отеле предусмотрены кроватки для малышей до 5 лет. Детям от 5 лет по правилам отеля нужна отдельная кровать, поэтому в анкете укажите их вместе со взрослыми, а малышей до 5 лет — отдельно. Не переживайте, если сомневаетесь в выборе номера: мы всё проверим и поможем подобрать самый комфортный вариант для вашей семьи.',
+  q4: 'А если я не планирую останавливаться в отеле?', a4: 'Мы задумали нашу свадьбу именно как уикенд вместе с вами. Для нас особенно ценны не только сама церемония и праздничный вечер, но и возможность провести несколько дней рядом с самыми близкими людьми.<br><br>Нам будет очень жаль, если у вас не получится остаться с нами в отеле, но мы с пониманием отнесёмся к вашим обстоятельствам.<br><br>Пожалуйста, выберите в анкете вариант «Без проживания в отеле» и отметьте дни, в которые вы сможете к нам присоединиться. Мы обязательно учтём вас при планировании рассадки и меню.',
+  q5: 'Какой дресс-код?', a5: 'Summer Formal, цвет приветствуется. Просим избегать полностью белых и полностью чёрных образов. Все подробности — <a href="dresscode.html">на странице дресс-кода</a>.',
+  footer: 'Panorama Kakheti Resort · Ахашени, Кахети · 2–4 июля 2027',
+},
+en: {
+  pick: 'Choose', picked: '✓ Selected',
+  title: 'Sasha & Yura · Wedding weekend in Kakheti · July 2–4, 2027',
+  heroDate: 'July 2 — 4, 2027', heroPlace: 'Join us for a wedding weekend in Kakheti.', heroCta: 'Share these days with us',
+  cdD: 'days', cdH: 'hours', cdM: 'minutes', cdS: 'seconds',
+  progEyebrow: 'The weekend', progTitle: 'Not just one evening, a whole weekend',
+  progLead: 'July, the vineyards of the Alazani Valley and three days together with the people closest to us.',
+  d1n: 'Day one', d1t: 'Rehearsal Dinner', d1w: 'Friday, July 2',
+  d1p: 'Our wedding weekend begins with a leisurely afternoon by the pool and long-awaited reunions. In the evening, we’ll gather on the rooftop, surrounded by the sunset colours of the Alazani Valley, to rehearse our ceremony under the chuppah. Then — dinner, music, laughter and a beautiful first evening together, looking forward to our most special day.',
+  d2n: 'Day two', d2t: 'Wedding Day', d2w: 'Saturday, July 3',
+  d2p: 'A leisurely morning by the pool, time to connect and get ready for the most special moment of our weekend. A sunset ceremony overlooking the Alazani Valley, followed by a poolside wedding dinner and dancing until dawn.',
+  d3n: 'Day three', d3t: 'Hangover Pool Party', d3w: 'Sunday, July 4 · 11 AM – 2 PM',
+  d3p: 'At 11 AM, we meet by the pool for a little post-party therapy: a hangover brunch, sunshine, music and, of course, a little more dancing! At 2 PM, we leave the resort together, taking home wonderful memories of our weekend.',
+  rsEyebrow: 'Where we’ll meet', rsLoc: 'Akhasheni · Kakheti · Georgia',
+  rsP1: 'We spent a long time looking for a place where we could not only celebrate our wedding, but also spend a few beautiful summer days together with you.',
+  rsP2: 'Nestled among the vineyards of the Alazani Valley is an intimate design resort where modern comfort meets Georgian hospitality. Leisurely breakfasts, sunny days by the pool, time to unwind at the SPA and evenings you never want to end.',
+  rsP3: 'This is exactly how we imagine our wedding weekend.',
+  rsRoad: 'Just 1.5 hours from Tbilisi. Yet it feels like a little holiday away.',
+  n1: 'thoughtfully designed rooms', n2: 'pools, including a hydrotherapy pool', n3b: '1.5', n3: 'hours from Tbilisi', n4: 'days of a little summer escape',
+  rsLink: 'Explore the resort →',
+  rcards: [
+    ['Intimate resort', 'Just 39 thoughtfully designed rooms, most with a balcony or terrace.'],
+    ['SPA & Wellness', 'A spacious SPA with pools, saunas, a hammam and a jacuzzi.'],
+    ['Summer by the pool', 'An outdoor pool, sunshine and sweeping views of the Alazani Valley.'],
+    ['A taste of Georgia', 'Contemporary Georgian cuisine, local ingredients and warm Kakhetian hospitality.'],
+    ['For the music lovers', 'A dedicated karaoke lounge for those who never want the evening to end.'],
+    ['Away from it all', 'Walks, fresh air and tranquillity among the vineyards.'],
+  ],
+  rsvpBy: 'Please RSVP by <span class="deadline-red">December 31, 2026</span>',
+  rsvpTitle: 'Spend these days with us',
+  rsvpLead: 'We want the people closest to us there not just for one evening but for the whole weekend: watching the sunset the night before, beside us for the big moment, and reliving it together by the pool the morning after. Let’s make it the best weekend of the summer.',
+  rsvpNote: 'Please RSVP by <span class="deadline-red">December 31, 2026</span>. We’re reserving rooms for our guests in advance and allocating them ourselves, so we need to know who’s coming and for which days. Everyone pays for their own stay <b>on site, at the hotel</b>.',
+  s1: 'When you’ll join us', s2: 'Who’s coming', s3: 'Your room',
+  pkg: {
+    fri_sat: { title: 'Friday + Saturday', sub: '2 nights · check-in July 2, check-out July 4', tag: 'Recommended', perk: 'This is how we planned it: three days together, no rush', items: ['Rehearsal Dinner', 'Wedding Day', 'Hangover Pool Party'] },
+    sat: { title: 'Saturday only', sub: '1 night · check-in July 3, check-out July 4', items: ['Wedding Day', 'Hangover Pool Party'] },
+    elsewhere: { title: 'Not staying at the resort' },
+    decline: { title: 'Can’t attend' },
+  },
+  nudgeSat: 'The rehearsal dinner is the warmest evening of the weekend: sunset on the rooftop, the ceremony rehearsal and the first hugs. Stay two nights, it would be a shame to miss it.', nudgeSatBtn: 'Add Friday',
+  elseBtn: 'Not staying at the resort', declineBtn: 'Let us know you can’t make it',
+  altElse: 'The best moments happen in between: breakfasts, the pool, late-night talks. Everyone will be at the resort, and we’d love to have you there with us.',
+  altElseYes: 'I’ll stay at the resort after all.', altElseNo: 'Continue without accommodation.',
+  altDecl: 'We’re so sorry you might not make it! Please confirm, or go back to the options.',
+  altDeclYes: 'Unfortunately, we can’t attend', altDeclNo: 'Go back',
+  fName: 'First and last name *', fEmail: 'Email *', fPhone: 'Phone / Telegram',
+  fAdults: 'Adults and children 5+', fKids: 'Children under 5', kidsHint: 'Under the resort’s rules, children aged 5 and over need their own bed, so please count them with the adults.',
+  kid: i => `Child ${i}`, kidAgePh: 'Age', age: a => a === 0 ? 'under 1' : `${a} y.o.`,
+  qCot: 'Do you need a baby cot?', qBed: 'Does your child need an extra bed?', yes: 'Yes', no: 'No',
+  evQ: 'Which days will you join?', ev1: 'Fri · Rehearsal Dinner', ev2: 'Sat · Wedding Day', ev3: 'Sun · Hangover Pool Party',
+  soloQ: 'You’re coming on your own:', soloOwnT: 'I’d like a room to myself.', soloShareT: 'I’m happy to share a room with other guests.',
+  share1: 'Share a room with one other guest', share2: 'Share a room with two other guests',
+  shareEst: 'Estimated rates per person, per night.',
+  mateWish: 'Already know who you’d like to share a room with? Let us know their names.',
+  perNightPP: 'per night',
+  comboTitle: 'How to fit your group', comboHint: 'We’ve matched options to your group. Tap one to select it, or build your own from the rooms below.', comboPick: 'Choose this option', comboOne: 'Everyone in one room', comboBest: 'Best value', comboNone: 'No ready-made option. Contact us and we’ll help.',
+  room: {
+    standard: 'A cosy room for two. A baby cot can be added for a child under 5.',
+    superior: 'More spacious than Standard, for two.',
+    junior: 'Balcony overlooking the Alazani Valley. A baby cot can be added for a child under 5.',
+    premier: 'Private terrace with direct pool access. A full-size extra bed can be added.',
+    suite: 'Two bedrooms, 45 m² panoramic balcony, full bathtub. For a group of 4–6.',
+  },
+  bed: { double: 'One large bed', twin: 'Two separate beds', any: '' },
+  perNight: '/ night', guests: n => `${n} guests`,
+  fitsYou: '✓ Fits your whole group', needMore: 'Needs a second room', add: 'Add room', addMore: 'Add another', selected: n => n > 1 ? `✓ Selected: ${n}` : '✓ Selected',
+  sumTitle: 'Your stay', total: 'Total', payOnSite: 'Paid on site, at the hotel', emptyCart: 'Pick a room on the left.', remove: 'remove',
+  cotTag: 'baby cot', extraTag: n => n > 1 ? `${n} extra beds` : 'extra bed', extraTbd: 'We’ll confirm the extra bed price separately.',
+  nights: n => `${n} ${n === 1 ? 'night' : 'nights'}`,
+  capOk: 'Enough room for everyone ✓',
+  errNoRoom: 'Add at least one room.', errCap: 'The selected rooms don’t have enough beds. Add a room or pick an option above.',
+  errPkg: 'Choose an option.', errName: 'Enter your first and last name, letters only.', errEmail: 'That email doesn’t look right. Use the format name@mail.com',
+  errPhone: 'Enter a phone number (+44 …) or a Telegram username.', errKids: 'Please let us know whether you need a baby cot.',
+  errSolo: 'Choose: a room to yourself or a shared room.', errMates: 'Choose how many guests you’re happy to share with.', errEvents: 'Tick at least one day.',
+  submit: 'Send reply', sending: 'Sending…', errSend: 'Couldn’t send. Please try again.',
+  errTaken: 'One of these rooms was just taken. We’ve refreshed the options, please pick another.',
+  cfTitle: 'Confirm your booking', cfLead: 'Please review your details and confirm.',
+  cfPkg: 'Stay', cfAcc: 'Accommodation', cfShare1: 'shared with one other guest', cfShare2: 'shared with two other guests', cfOwn: 'room to myself',
+  cfEst: 'Estimated total', cfTotal: 'Total',
+  cfPay: 'Accommodation is paid for individually at the hotel.', cfFinal: 'We’ll confirm the final price once room allocations are complete.',
+  reqT: 'A small but important request from us 🤍',
+  req: ['We’re reserving rooms for our guests in advance and guaranteeing their payment to the hotel.', 'Please confirm your booking if you’re sure of your plans and are happy to cover the cost of your accommodation.', 'If your plans change, please let us know as soon as possible. After a certain date, we will no longer be able to cancel your reservation and will have to cover the cost ourselves.', 'Thank you for your understanding and consideration!'],
+  cfCheckRange: 'I confirm my booking and agree to cover the cost of my accommodation within the indicated price range.',
+  cfCheckFixed: s => `I confirm my booking and agree to cover the cost of my accommodation: ${s}.`,
+  cfYes: 'Confirm and submit', cfBack: 'Go back and edit',
+  doneT: 'It’s official! See you in Kakheti!',
+  doneX: ['We’re so happy you’ll be joining us! We can’t wait to spend these beautiful summer days surrounded by the people we love. So many joyful, beautiful and unforgettable moments await us.', 'We’re already counting down the days until we see you!'],
+  doneSig: 'With love, Sasha & Yura ♡',
+  doneDeclineT: 'Thank you for letting us know', doneDeclineX: ['We’re so sorry you can’t make it. We’ll miss you and will be sure to share photos!'],
+  dfReady: 'You’re now 90% ready', dfLeft: 'One detail left: the dress code for all three days', dcOpen: 'Open the dress code →',
+  sentNote: 'Your reply has been sent.', sentLink: 'Open the details page →', thBack: '← Back to the main page',
+  dcEyebrow: 'Dress code', dcLead: 'Dressy, light and summery. Any colours, from soft pastels to the boldest shades, prints and interesting silhouettes. We only ask you to avoid all-white and all-black looks. Each of the three days has its own mood.',
+  dcNo: 'No all-white or all-black looks',
+  faqEyebrow: 'FAQ', faqTitle: 'Good to know',
+  q1: 'How do I pay for my room?', a1: 'You pay on site, at the hotel. Nothing to transfer in advance: your room is reserved once you submit your RSVP, and you pay for it when you arrive.',
+  q2: 'How do I get there?', a2: 'The resort is approximately a 1.5-hour drive from Tbilisi Airport. For your convenience, we’ll arrange group transfers: one departure from Tbilisi on Friday, one on Saturday, and one return transfer on Sunday. Closer to the wedding, we’ll collect your travel details and share the departure times and meeting points.',
+  q3: 'Are children welcome?', a3: 'Absolutely! We love your little ones and would be delighted to share this celebration with them. The resort offers baby cots for little ones under 5. Under the resort’s rules, children aged 5 and over need their own bed, so please count them with the adults in your RSVP and list children under 5 separately. Don’t worry if you’re unsure which room to choose — we’ll review your booking and help find the most comfortable option for your family.',
+  q4: 'What if I’m not planning to stay at the resort?', a4: 'We’ve imagined our wedding as an entire weekend together. Beyond the ceremony and celebration itself, what makes it truly special for us is the opportunity to spend a few days with the people we love.<br><br>We’ll be very sorry if you’re unable to stay with us at the resort, but we completely understand that everyone’s circumstances are different.<br><br>Please select “Not staying at the resort” in your RSVP and indicate which days you’ll be joining us, so we can include you in our seating and menu arrangements.',
+  q5: 'What’s the dress code?', a5: 'Summer Formal, colour encouraged. Please avoid all-white and all-black looks. All the details are <a href="dresscode.html">on the dress code page</a>.',
+  footer: 'Panorama Kakheti Resort · Akhasheni, Kakheti · July 2–4, 2027',
+},
+};
+
+/* ---- данные ---- */
+const RESORT_PHOTOS = [   // положите файлы в папку img/ (фото согласует Саша)
+  ['img/resort-premier.jpg', 'Интерьер номера Premier с видом на террасу'],
+  ['img/resort-spa.jpg', 'Крытый панорамный бассейн / SPA'],
+  ['img/resort-pool.jpg', 'Открытый бассейн и шезлонги'],
+  ['img/resort-food.jpg', 'Грузинские блюда или ресторан Panorama'],
+  ['img/resort-karaoke.jpg', 'Караоке-пространство'],
+  ['img/resort-vineyards.jpg', 'Виноградники / прогулочная территория'],
+];
+const PALETTE = ['#e81973', '#ff6821', '#d52334', '#f6d539', '#a0b83a', '#008b78', '#12a8ca', '#2451ac', '#8a41a5', '#762747', '#e9b2c7', '#b8cce8', '#b6a3d8', '#344861', '#f2d8a3', '#3e6154', '#e6adbb'];
+const PACKAGES = { fri_sat: { nights: 2 }, sat: { nights: 1 }, elsewhere: { nights: 0 }, decline: { nights: 0 } };
+// base — основные места; extra — доп. кровати (полноценные); cot — можно ли детскую кроватку
+const ROOMS = {
+  standard: { name: 'Standard', price: 500,  base: 2, extra: 0, cot: true,  beds: { double: 4, twin: 1 } },
+  superior: { name: 'Superior', price: 520,  base: 2, extra: 0, cot: false, beds: { double: 8, twin: 6 } },
+  junior:   { name: 'Junior',   price: 570,  base: 2, extra: 0, cot: true,  beds: { double: 6, twin: 3 } },
+  premier:  { name: 'Premier',  price: 620,  base: 2, extra: 1, cot: true,  beds: { double: 6, twin: 4 } },
+  suite:    { name: 'Suite',    price: 1200, base: 4, extra: 2, cot: false, beds: { any: 1 } },
+};
+const PKG_RU = { fri_sat: 'Пятница + суббота', sat: 'Только суббота', elsewhere: 'Без проживания в отеле', decline: 'Не сможет приехать' };
+
+/* ========================================================= */
+const S = { lang: 'ru', pkg: null, alt: null, adults: 2, kids: [], cart: [], solo: null, mates: null, booked: {}, done: null };
+const $ = id => document.getElementById(id);
+const L = () => T[S.lang];
+const P = type => Math.round(ROOMS[type].price / CONFIG.usdRate);                    // USD за ночь
+const fmt = n => { n = Math.round(n); return S.lang === 'en' ? '$' + n.toLocaleString('en-US') : n.toLocaleString('ru-RU') + ' $'; };
+const fmtR = ([a, b]) => S.lang === 'en' ? `$${a}–${b}` : `${a}–${b} $`;
+const staying = () => S.pkg === 'fri_sat' || S.pkg === 'sat';
+const nights = () => PACKAGES[S.pkg]?.nights || 0;
+const isSolo = () => staying() && S.adults === 1 && S.kids.length === 0;
+const sharing = () => isSolo() && S.solo === 'share';
+const shareRange = () => S.mates ? CONFIG.share[S.mates].map(x => x * nights()) : null;
+
+/* ---------- состав компании ---------- */
+function party() {
+  const E = 0;                                               // дети от 5 лет считаются взрослыми
+  const C = S.kids.filter(k => k.need === true).length;      // нужна детская кроватка (дети до 5)
+  return { A: S.adults, K: S.kids.length, E, C };
+}
+// какие категории вообще показываем этой компании
+function allowed(type) {
+  const { A, K, E } = party();
+  if (type === 'suite' && !(K === 0 && (A === 4 || A === 6))) return false;  // п.10
+  if (isSolo() && S.solo === 'own' && (type === 'premier' || type === 'suite')) return false; // п.16А
+  if (E > 0 && type !== 'premier') return false;                              // п.13
+  return true;
+}
+// раскладка доп. кроватей и кроваток по набору номеров; null — не помещаются
+function plan(types) {
+  const { A, E, C } = party();
+  if (!types.length || types.length > A) return null;                // в каждом номере хотя бы один взрослый
+  const sleepers = A + E;
+  let need = sleepers - types.reduce((s, t) => s + ROOMS[t].base, 0);
+  const rows = types.map(t => ({ type: t, extra: 0, cot: 0 }));
+  ['suite', 'premier'].forEach(kind => rows.forEach(r => { while (r.type === kind && need > 0 && r.extra < ROOMS[r.type].extra) { r.extra++; need--; } }));
+  if (need > 0) return null;
+  let cots = C;
+  rows.forEach(r => { if (cots > 0 && ROOMS[r.type].cot && r.extra === 0) { r.cot = 1; cots--; } });
+  if (cots > 0) return null;
+  return rows;
+}
+const availType = t => Object.keys(ROOMS[t].beds).reduce((s, b) => s + ROOMS[t].beds[b] - (S.booked[t + '|' + b] || 0), 0);
+function freeBed(type, bed) {
+  const inCart = S.cart.filter(c => c.type === type && c.bed === bed).length;
+  return (ROOMS[type].beds[bed] || 0) - (S.booked[type + '|' + bed] || 0) - inCart;
+}
+function combos() {
+  const keys = Object.keys(ROOMS).filter(allowed), out = [];
+  const walk = (start, picked) => {
+    if (picked.length && plan(picked)) {
+      const cnt = {}; picked.forEach(t => cnt[t] = (cnt[t] || 0) + 1);
+      if (Object.keys(cnt).every(t => cnt[t] <= availType(t))) out.push({ types: [...picked], price: picked.reduce((s, t) => s + P(t), 0) });
+      return;
+    }
+    if (picked.length >= 3) return;
+    for (let i = start; i < keys.length; i++) walk(i, [...picked, keys[i]]);
+  };
+  walk(0, []);
+  return out.sort((a, b) => a.types.length - b.types.length || a.price - b.price).slice(0, 4);
+}
+
+/* ---------- рендер ---------- */
+function detectLang() {
+  const q = new URLSearchParams(location.search).get('lang');
+  if (T[q]) return q;
+  try { const s = localStorage.getItem('wlang'); if (T[s]) return s; } catch (e) {}
+  return (navigator.language || 'ru').slice(0, 2) === 'en' ? 'en' : 'ru';
+}
+function setLang(l) {
+  S.lang = l;
+  try { localStorage.setItem('wlang', l); } catch (e) {}
+  document.documentElement.lang = l;
+  document.title = L().title;
+  document.querySelectorAll('[data-i18n]').forEach(el => { const v = L()[el.dataset.i18n]; if (typeof v === 'string') el.innerHTML = v; });
+  document.querySelectorAll('[data-lang]').forEach(b => b.classList.toggle('on', b.dataset.lang === l));
+  const [a, b] = CONFIG.names[l];
+  $('heroNames').innerHTML = `${a} <em>&amp;</em> ${b}`;
+  $('footNames').innerHTML = `${a} &amp; ${b}`;
+  $('thNames').textContent = `${a} & ${b}`;
+  $('errMsg').textContent = '';
+  renderResort();
+  Object.keys(RULES).forEach(id => { if ($(id).classList.contains('invalid')) checkField(id, true); });
+  if (S.done) fillDone(S.done);
+  renderPkgs(); renderAll(); tick();
+}
+function renderResort() {
+  $('rcards').innerHTML = L().rcards.map(([h, p], i) => `
+    <div class="rcard reveal in"><div class="ph" data-need="${RESORT_PHOTOS[i][0]} — ${RESORT_PHOTOS[i][1]}"><img src="${RESORT_PHOTOS[i][0]}" alt="${h}" loading="lazy"></div>
+    <div class="txt"><h3>${h}</h3><p>${p}</p></div></div>`).join('');
+  document.querySelectorAll('.ph img').forEach(img => {
+    const mark = () => img.parentElement.classList.add('missing');
+    if (img.complete && !img.naturalWidth) mark(); else img.onerror = mark;
+  });
+}
+function renderPkgs() {
+  const t = L();
+  $('pkgs').innerHTML = ['fri_sat', 'sat'].map(k => { const p = t.pkg[k]; return `
+    <button type="button" class="pkg ${k === 'fri_sat' ? 'feat' : ''} ${S.pkg === k ? 'on' : ''}" data-pkg="${k}">
+      ${p.tag ? `<span class="tag">${p.tag}</span>` : ''}<span class="check-mark">✓</span>
+      <h4>${p.title}</h4><div class="sub">${p.sub}</div>
+      <ul>${p.items.map(i => `<li>${i}</li>`).join('')}</ul>
+      ${p.perk ? `<div class="perk">${p.perk}</div>` : ''}
+      <span class="pick">${S.pkg === k ? t.picked : t.pick}</span>
+    </button>`; }).join('');
+  $('elseBtn').classList.toggle('on', S.pkg === 'elsewhere' || S.alt === 'elsewhere');
+  $('declineBtn').classList.toggle('on', S.pkg === 'decline' || S.alt === 'decline');
+  $('nudge').classList.toggle('hidden', S.pkg !== 'sat');
+  $('nudgeText').textContent = t.nudgeSat; $('nudgeBtn').textContent = t.nudgeSatBtn;
+  $('altBox').classList.toggle('hidden', !S.alt);
+  if (S.alt) {
+    const k = S.alt === 'elsewhere' ? 'altElse' : 'altDecl';
+    $('altText').textContent = t[k]; $('altYes').textContent = t[k + 'Yes']; $('altNo').textContent = t[k + 'No'];
+  }
+}
+function setPkg(k) {
+  S.pkg = k; S.alt = null;
+  if (!staying()) S.cart = [];
+  renderPkgs();
+  const show = !!k;
+  $('stepGuests').classList.toggle('hidden', !show);
+  $('stepFinal').classList.toggle('hidden', !show);
+  $('stepRooms').classList.toggle('hidden', !staying());
+  $('eventsBox').classList.toggle('hidden', k !== 'elsewhere');
+  $('guestCounts1').classList.toggle('hidden', k === 'decline');
+  $('guestCounts2').classList.toggle('hidden', k === 'decline');
+  $('kidRows').classList.toggle('hidden', k === 'decline'); $('kidsHint').classList.toggle('hidden', k === 'decline');
+  renderAll();
+  if (k === 'fri_sat' || k === 'decline' || k === 'elsewhere') $('stepGuests').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+function openAlt(kind) {
+  S.alt = kind; S.pkg = null; S.cart = [];
+  ['stepGuests', 'stepRooms', 'stepFinal'].forEach(id => $(id).classList.add('hidden'));
+  renderPkgs();
+}
+function renderKids() {
+  const t = L();
+  $('adultsV').textContent = S.adults;
+  $('kidsV').textContent = S.kids.length;
+  $('kidRows').innerHTML = S.kids.map((k, i) => {
+    const q = t.qCot;
+    return `<div class="kidrow"><b>${t.kid(i + 1)}</b>
+      ${q && staying() ? `<div class="yn"><span>${q}</span><button type="button" data-need="${i}:1" class="${k.need === true ? 'on' : ''}">${t.yes}</button><button type="button" data-need="${i}:0" class="${k.need === false ? 'on' : ''}">${t.no}</button></div>` : ''}
+    </div>`;
+  }).join('');
+}
+function renderSolo() {
+  const t = L(), solo = isSolo();
+  $('soloBox').classList.toggle('hidden', !solo);
+  document.querySelectorAll('[data-solo]').forEach(b => b.classList.toggle('on', b.dataset.solo === S.solo));
+  $('shareBox').classList.toggle('hidden', !sharing());
+  document.querySelectorAll('[data-mates]').forEach(b => b.classList.toggle('on', +b.dataset.mates === S.mates));
+  $('pr1').textContent = fmtR(CONFIG.share[1]) + ' ' + t.perNightPP;
+  $('pr2').textContent = fmtR(CONFIG.share[2]) + ' ' + t.perNightPP;
+  const hideRooms = sharing() || (solo && !S.solo);
+  $('roomLayout').classList.toggle('hidden', hideRooms);
+  $('combos').classList.toggle('hidden', hideRooms);
+  $('shareSummary').classList.toggle('hidden', !sharing() || !S.mates);
+  if (sharing() && S.mates) {
+    $('shareSummary').innerHTML = `<div class="total"><span>${t.cfEst} · ${t.nights(nights())}</span><b>${fmtR(shareRange())}</b></div><div class="hint" style="text-align:right">${t.payOnSite}</div>`;
+  }
+  if (hideRooms) S.cart = [];
+}
+function renderCombos() {
+  const t = L(), { A, K, E, C } = party();
+  if ((A + K <= 2 && !E && !C) || isSolo()) { $('combos').innerHTML = ''; return; }
+  const list = combos(), n = nights() || 1;
+  const cheapest = list.reduce((m, c) => !m || c.price < m.price ? c : m, null);
+  $('combos').innerHTML = `<div class="combos"><h4>${t.comboTitle}</h4><p class="hint" style="margin:0 0 14px">${t.comboHint}</p><div class="combo-list">${
+    list.length ? list.map((c, i) => {
+      const pl = plan(c.types), ex = pl.reduce((s, r) => s + r.extra, 0), cot = pl.reduce((s, r) => s + r.cot, 0);
+      const cnt = {}; c.types.forEach(x => cnt[x] = (cnt[x] || 0) + 1);
+      const name = Object.entries(cnt).map(([k, m]) => (m > 1 ? m + ' × ' : '') + ROOMS[k].name).join(' + ');
+      const tag = i === 0 && c.types.length === 1 ? t.comboOne : c === cheapest && i !== 0 ? t.comboBest : '';
+      return `<button type="button" class="combo" data-combo="${c.types.join(',')}">${tag ? `<span class="tag">${tag}</span>` : ''}
+        <b>${name}${ex ? ` <small>+ ${t.extraTag(ex)}</small>` : ''}${cot ? ` <small>+ ${t.cotTag}</small>` : ''}</b>
+        <span>${fmt(c.price * n)} <small>· ${t.nights(n)}</small></span><em>${t.comboPick}</em></button>`;
+    }).join('') : `<p class="hint">${t.comboNone}</p>`}</div></div>`;
+}
+function renderRooms() {
+  const t = L();
+  renderCombos();
+  const { A, K, E } = party(), big = A + K > 2 || E > 0;
+  const list = Object.keys(ROOMS).filter(k => allowed(k) && availType(k) > 0)
+    .sort((a, b) => big ? !!plan([b]) - !!plan([a]) : 0);
+  $('rooms').innerHTML = list.map(k => {
+    const r = ROOMS[k], fit = !!plan([k]);
+    const bedKeys = Object.keys(r.beds);
+    const sel = r._sel && freeBed(k, r._sel) > 0 ? r._sel : bedKeys.find(b => freeBed(k, b) > 0) || bedKeys[0];
+    r._sel = sel;
+    const inCart = S.cart.filter(c => c.type === k).length;
+    const canAdd = bedKeys.some(b => freeBed(k, b) > 0);
+    const guests = t.guests(r.extra ? `${r.base}–${r.base + r.extra}` : r.base);
+    return `<div class="room ${inCart ? 'selected' : ''} ${big && !fit ? 'nofit' : ''}">
+      <span class="selmark">${t.selected(inCart)}</span>
+      ${big ? `<div class="fit ${fit ? 'yes' : ''}">${fit ? t.fitsYou : t.needMore}</div>` : ''}
+      <div class="top"><h4>${r.name}</h4><div class="price">${fmt(P(k))} <small>${t.perNight}</small></div></div>
+      <div class="desc">${t.room[k]}</div>
+      <div class="meta"><span class="chip">${guests}</span></div>
+      ${bedKeys[0] !== 'any'
+        ? `<div class="addlbl">${inCart ? t.addMore : t.add}:</div><div class="addbeds">${bedKeys.filter(b => freeBed(k, b) > 0).map(b =>
+            `<button type="button" class="add" data-addbed="${k}:${b}">+ ${t.bed[b]}</button>`).join('')}</div>`
+        : `<button type="button" class="add" data-addbed="${k}:any" ${canAdd ? '' : 'disabled'}>+ ${inCart ? t.addMore : t.add}</button>`}
+    </div>`;
+  }).join('');
+}
+function cartPlan() { return plan(S.cart.map(c => c.type)); }
+function renderCart() {
+  const t = L(), n = nights();
+  $('nightsInfo').textContent = n ? `${t.nights(n)} · ${t.pkg[S.pkg].title}` : '';
+  const pl = cartPlan();
+  if (!S.cart.length) $('cart').innerHTML = `<div class="empty">${t.emptyCart}</div>`;
+  else $('cart').innerHTML = S.cart.map((c, i) => {
+    const r = ROOMS[c.type], p = pl ? pl[i] : null;
+    const tags = p ? [p.extra ? t.extraTag(p.extra) : '', p.cot ? t.cotTag : ''].filter(Boolean).join(', ') : '';
+    return `<div class="line"><div><b style="font-weight:500">${r.name}</b>${c.bed !== 'any' ? ' · ' + t.bed[c.bed] : ''}${tags ? `<br><small style="color:var(--muted)">+ ${tags}</small>` : ''}<br>
+      <span style="color:var(--muted)">${fmt(P(c.type))} × ${n}</span><br><button class="x" data-rm="${i}">${t.remove}</button></div><div>${fmt(P(c.type) * n)}</div></div>`;
+  }).join('');
+  $('totalV').textContent = fmt(S.cart.reduce((s, c) => s + P(c.type) * n, 0));
+  const v = validateRooms(), ex = pl ? pl.some(r => r.extra) : false;
+  $('capMsg').innerHTML = S.cart.length ? `<div class="cap ${v ? 'bad' : 'ok'}">${v || t.capOk}${ex ? `<br><span style="opacity:.8">${t.extraTbd}</span>` : ''}</div>` : '';
+}
+function validateRooms() {
+  const t = L();
+  if (sharing()) return S.mates ? '' : t.errMates;
+  if (isSolo() && !S.solo) return t.errSolo;
+  if (!S.cart.length) return t.errNoRoom;
+  if (!cartPlan()) return t.errCap;
+  return '';
+}
+function renderAll() { renderKids(); renderSolo(); if (!$('roomLayout').classList.contains('hidden')) renderRooms(); else renderCombos(); renderCart(); }
+function pickCombo(types) {
+  S.cart = [];
+  types.forEach(k => {
+    const bedKeys = Object.keys(ROOMS[k].beds);
+    const b = ROOMS[k]._sel && freeBed(k, ROOMS[k]._sel) > 0 ? ROOMS[k]._sel : bedKeys.find(x => freeBed(k, x) > 0);
+    if (b) S.cart.push({ type: k, bed: b });
+  });
+  renderRooms(); renderCart();
+}
+
+/* ---------- финальная страница ---------- */
+function fillDone(kind) {
+  const t = L(), dec = kind === 'decline';
+  $('doneTitle').textContent = dec ? t.doneDeclineT : t.doneT;
+  $('doneText').innerHTML = (dec ? t.doneDeclineX : t.doneX).map(p => `<p>${p}</p>`).join('') + (dec ? '' : `<div class="sig">${t.doneSig}</div>`);
+  $('dcTeaser').classList.toggle('hidden', dec);
+}
+function showDone(kind, fromNav) {
+  S.done = kind;
+  try { localStorage.setItem('wdone', kind); } catch (e) {}
+  $('formArea').classList.add('hidden'); $('sentBox').classList.remove('hidden');
+  document.body.classList.add('thanks-mode'); $('thanksPage').classList.remove('hidden');
+  fillDone(kind);
+  if (!fromNav && location.hash !== '#thanks') history.pushState(null, '', '#thanks');
+  scrollTo(0, 0);
+}
+function hideThanks() { document.body.classList.remove('thanks-mode'); $('thanksPage').classList.add('hidden'); }
+addEventListener('hashchange', () => { if (location.hash === '#thanks' && S.done) showDone(S.done, true); else hideThanks(); });
+$('thBack').onclick = e => { e.preventDefault(); history.pushState(null, '', location.pathname + location.search); hideThanks(); scrollTo(0, 0); };
+
+/* ---------- валидация полей ---------- */
+const RULES = {
+  fName: v => /^[\p{L}][\p{L}'’.\-]*(\s+[\p{L}][\p{L}'’.\-]*)+$/u.test(v) ? '' : 'errName',
+  fEmail: v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) ? '' : 'errEmail',
+  fPhone: v => !v || /^\+?[\d\s()\-]{7,}$/.test(v) || /^@?[A-Za-z0-9_]{5,32}$/.test(v) ? '' : 'errPhone',
+};
+function checkField(id, show) {
+  const el = $(id), v = el.value.trim(), k = RULES[id](v);
+  if (show || el.classList.contains('invalid')) {
+    el.classList.toggle('invalid', !!k); el.classList.toggle('valid', !k && !!v);
+    el.setAttribute('aria-invalid', k ? 'true' : 'false');
+    $(id + 'Err').textContent = k ? L()[k] : '';
+  }
+  return !k;
+}
+Object.keys(RULES).forEach(id => {
+  $(id).addEventListener('blur', () => checkField(id, true));
+  $(id).addEventListener('input', () => checkField(id, false));
+});
+
+/* ---------- события ---------- */
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const d = b.dataset;
+  if (d.lang) return setLang(d.lang);
+  if (d.pkg) setPkg(d.pkg);
+  if (d.combo) pickCombo(d.combo.split(','));
+  if (d.solo) { S.solo = d.solo; S.cart = []; renderAll(); }
+  if (d.mates) { S.mates = +d.mates; renderAll(); }
+  if (d.need) { const [i, v] = d.need.split(':'); S.kids[+i].need = v === '1'; S.cart = []; renderAll(); }
+  if (d.d) {
+    const [what, dd] = d.d.split(':');
+    if (what === 'adults') S.adults = Math.max(1, Math.min(12, S.adults + +dd));
+    if (what === 'kids') { if (+dd > 0 && S.kids.length < 8) S.kids.push({ age: null, need: null }); if (+dd < 0) S.kids.pop(); }
+    S.cart = []; renderAll();
+  }
+  if (d.addbed) { const [k, bd] = d.addbed.split(':'); if (freeBed(k, bd) > 0) { ROOMS[k]._sel = bd; S.cart.push({ type: k, bed: bd }); renderRooms(); renderCart(); } }
+  if (d.add) { const k = d.add, bd = ROOMS[k]._sel; if (bd && freeBed(k, bd) > 0) { S.cart.push({ type: k, bed: bd }); renderRooms(); renderCart(); } }
+  if (d.rm !== undefined) { S.cart.splice(+d.rm, 1); renderRooms(); renderCart(); }
+});
+document.addEventListener('change', e => {
+  const el = e.target;
+  if (el.dataset.kid !== undefined) { S.kids[+el.dataset.kid].age = el.value === '' ? null : +el.value; renderAll(); }
+});
+$('elseBtn').onclick = () => openAlt('elsewhere');
+$('declineBtn').onclick = () => openAlt('decline');
+$('altYes').onclick = () => S.alt === 'elsewhere' ? setPkg('fri_sat') : setPkg('decline');
+$('altNo').onclick = () => { if (S.alt === 'elsewhere') setPkg('elsewhere'); else { S.alt = null; renderPkgs(); } };
+$('nudgeBtn').onclick = () => setPkg('fri_sat');
+
+/* ---------- наличие (скрыто от гостей, учитывается при подборе) ---------- */
+async function loadAvailability() {
+  if (!CONFIG.endpoint) return;
+  try { const j = await (await fetch(CONFIG.endpoint + '?action=availability')).json(); if (j.booked) { S.booked = j.booked; renderAll(); } }
+  catch (err) { console.warn('availability', err); }
+}
+
+/* ---------- отправка ---------- */
+$('submitBtn').onclick = () => {
+  const t = L(), err = m => { $('errMsg').textContent = m; };
+  err('');
+  if (!S.pkg) return err(t.errPkg);
+  const bad = Object.keys(RULES).filter(id => !checkField(id, true));
+  if (bad.length) { $(bad[0]).focus(); $(bad[0]).scrollIntoView({ block: 'center', behavior: 'smooth' }); return err(t[RULES[bad[0]]($(bad[0]).value.trim())]); }
+  if (S.pkg !== 'decline' && S.kids.some(k => staying() && k.need === null)) return err(t.errKids);
+  const events = S.pkg === 'elsewhere' ? [...document.querySelectorAll('.ev:checked')].map(x => x.value) : [];
+  if (S.pkg === 'elsewhere' && !events.length) return err(t.errEvents);
+  if (staying()) { const v = validateRooms(); if (v) return err(v); }
+  const n = nights(), pl = staying() && !sharing() ? cartPlan() : null;
+  const payload = {
+    lang: S.lang, name: $('fName').value.trim(), email: $('fEmail').value.trim(), phone: $('fPhone').value.trim(),
+    package: S.pkg, packageTitle: PKG_RU[S.pkg],
+    adults: S.pkg === 'decline' ? 0 : S.adults,
+    kids: S.pkg === 'decline' ? [] : S.kids.map(k => ({ cot: k.need === true })),
+    nights: staying() ? n : 0, events,
+    roomShare: isSolo() ? S.solo : '', mates: sharing() ? S.mates : 0,
+    roommateWish: sharing() ? $('fMate').value.trim() : '',
+    rooms: pl ? S.cart.map((c, i) => ({ type: c.type, name: ROOMS[c.type].name, bed: c.bed, extra: pl[i].extra, cot: pl[i].cot, price: ROOMS[c.type].price })) : [],
+    total: pl ? S.cart.reduce((s, c) => s + ROOMS[c.type].price * n, 0) : 0,          // GEL
+    totalUsd: pl ? S.cart.reduce((s, c) => s + P(c.type) * n, 0) : 0,
+    rangeUsd: sharing() ? shareRange() : null,
+  };
+  if (staying()) openConfirm(payload); else send(payload);
+};
+function openConfirm(p) {
+  const t = L(), share = !!p.rangeUsd;
+  const amount = share ? fmtR(p.rangeUsd) : fmt(p.totalUsd);
+  const acc = share ? (p.mates === 1 ? t.cfShare1 : t.cfShare2)
+    : p.rooms.map(r => `${r.name}${r.bed !== 'any' ? ' · ' + t.bed[r.bed] : ''}${r.extra ? ' + ' + t.extraTag(r.extra) : ''}${r.cot ? ' + ' + t.cotTag : ''}`).join('<br>');
+  $('cfBody').innerHTML = `
+    <dl>
+      <dt>${t.cfPkg}</dt><dd>${t.pkg[p.package].title} · ${t.nights(p.nights)}</dd>
+      <dt>${t.cfAcc}</dt><dd>${acc}</dd>
+      <dt>${share ? t.cfEst : t.cfTotal}</dt><dd class="cf-total">${amount}</dd>
+    </dl>
+    <p class="pay-note">${t.cfPay}${share ? '<br>' + t.cfFinal : ''}${p.rooms.some(r => r.extra) ? '<br>' + t.extraTbd : ''}</p>
+    <div class="req"><h4>${t.reqT}</h4>${t.req.map(x => `<p>${x}</p>`).join('')}</div>
+`;
+  $('cfAgreeWrap').innerHTML = `<label class="check cf-check"><input type="checkbox" id="cfAgree"> <span>${share ? t.cfCheckRange : t.cfCheckFixed(amount)}</span></label>`;
+  $('confirm').querySelector('.cf-scroll').scrollTop = 0;
+  $('cfYes').disabled = true;
+  $('cfAgree').onchange = e => { $('cfYes').disabled = !e.target.checked; };
+  $('cfYes').onclick = () => { closeConfirm(); send(p); };
+  $('confirm').classList.add('on'); document.body.style.overflow = 'hidden';
+}
+function closeConfirm() { $('confirm').classList.remove('on'); document.body.style.overflow = ''; }
+$('cfBack').onclick = closeConfirm;
+$('confirm').addEventListener('click', e => { if (e.target.id === 'confirm') closeConfirm(); });
+async function send(payload) {
+  const t = L(), btn = $('submitBtn'); btn.disabled = true; btn.textContent = t.sending;
+  try {
+    if (CONFIG.endpoint) {
+      const j = await (await fetch(CONFIG.endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) })).json();
+      if (!j.ok) { if (j.booked) { S.booked = j.booked; S.cart = []; renderAll(); throw new Error(t.errTaken); } throw new Error(t.errSend); }
+    } else { console.log('DEMO payload', JSON.stringify(payload)); await new Promise(r => setTimeout(r, 500)); }
+    showDone(payload.package);
+  } catch (e) { $('errMsg').textContent = e.message && e.message !== 'Failed to fetch' ? e.message : t.errSend; }
+  finally { btn.disabled = false; btn.textContent = L().submit; }
+}
+
+/* ---------- оформление ---------- */
+$('palette').innerHTML = PALETTE.map(c => `<span class="sw" style="--c:${c}"></span>`).join('');
+const WEDDING = new Date('2027-07-03T16:00:00+04:00');
+function tick() {
+  const d = Math.max(0, WEDDING - Date.now()), t = L();
+  const v = [Math.floor(d / 864e5), Math.floor(d / 36e5) % 24, Math.floor(d / 6e4) % 60, Math.floor(d / 1e3) % 60];
+  $('countdown').innerHTML = [t.cdD, t.cdH, t.cdM, t.cdS].map((l, i) => `<div><b>${String(v[i]).padStart(i ? 2 : 1, '0')}</b><span>${l}</span></div>`).join('');
+}
+setInterval(tick, 1000);
+const heroBg = $('heroBg');
+addEventListener('scroll', () => { if (scrollY < innerHeight) heroBg.style.transform = `translateY(${scrollY * 0.3}px) scale(1)`; }, { passive: true });
+heroBg.addEventListener('animationend', () => heroBg.style.animation = 'none');
+const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 }) : null;
+document.querySelectorAll('.reveal, .step, .fact').forEach(el => { el.classList.add('reveal'); io ? io.observe(el) : el.classList.add('in'); });
+
+/* TEST: сброс сохранённого ответа. Удалить перед запуском */
+$('testReset').onclick = () => { try { localStorage.removeItem('wdone'); } catch (e) {} location.href = location.pathname + location.search; };
+/* /TEST */
+setLang(detectLang()); loadAvailability();
+try { const dn = localStorage.getItem('wdone'); if (dn) { S.done = dn; $('formArea').classList.add('hidden'); $('sentBox').classList.remove('hidden'); if (location.hash === '#thanks') showDone(dn, true); } } catch (e) {}
+</script>
+</body>
+</html>
